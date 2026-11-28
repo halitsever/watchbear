@@ -50,7 +50,7 @@ The browser extension runs on Chrome, Microsoft Edge, Safari and Opera. Firefox 
 
 The party size limit is the same for everyone: Teleparty says up to 1,000 people can join one party.
 
-## What Teleparty Premium adds
+## Teleparty Premium features
 
 ### More streaming services
 

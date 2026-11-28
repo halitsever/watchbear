@@ -1,5 +1,5 @@
 ---
-title: How to do a watch party on Discord, three ways compared
+title: "How to host a Discord watch party: three ways compared"
 seoTitle: "Discord Watch Party: 3 Ways to Watch Together · Watchbear"
 description: How to do a Discord watch party. The Watch Together activity, Go Live screen sharing and a sync extension next to a voice channel, with their limits and setup.
 dek: Discord gives you two built-in ways to watch something with your server, and each has a catch. Here is what Watch Together and Go Live can and can't do, and how to keep the voice channel while watching Netflix in sync.

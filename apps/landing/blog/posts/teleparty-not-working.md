@@ -39,7 +39,7 @@ The good news is that most of them have a short list of causes. Below are the fi
 
 This is Teleparty's first answer for almost every problem: "please uninstall and reinstall Teleparty to make sure you have the latest version." Streaming sites change their players often, and an old copy of the extension can stop recognizing them.
 
-Remove Teleparty from Chrome's extensions page, add it again from the store, and reload the video page. Everyone in the party should do this, not just the host. An old version on one friend's computer is enough to break the party for them.
+Remove Teleparty from Chrome's extensions page, add it again from the Chrome Web Store so you get the latest version, and reload the video page. Everyone in the party should do this, not just the host. An old version on one friend's computer is enough to break the party for them.
 
 ## 2. Check that you are on a video page
 
@@ -57,7 +57,7 @@ Teleparty's browser extension runs on Chrome, Microsoft Edge, Safari and Opera. 
 
 ## 5. Check the service is on your plan
 
-Teleparty's free plan covers Netflix, Disney+, Hulu, Amazon, YouTube and HBO Max. Crunchyroll, Paramount+ and ESPN+ need Teleparty Premium. If a party works on Netflix but not on Crunchyroll, this is the likely reason, and it isn't a bug. [Is Teleparty free?](is-teleparty-free.html) lists what each plan includes.
+Teleparty only works on a streaming service it lists. Its free plan covers Netflix, Disney+, Hulu, Amazon Prime Video, YouTube and HBO Max. Crunchyroll, Paramount+ and ESPN+ need Teleparty Premium. If a party works on Netflix but not on Crunchyroll, this is the likely reason, and it isn't a bug. [Is Teleparty free?](is-teleparty-free.html) lists what each plan includes.
 
 The same goes for the camera and microphone. Only Premium users can turn them on. Everyone can see and hear the Premium users in the party, but a free user's camera button won't do anything.
 

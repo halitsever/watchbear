@@ -5,13 +5,14 @@ description: Three ways to watch YouTube together with friends online, compared.
 dek: You can share your screen on a call, or you can give everyone their own player and keep those players in sync. Here's how the options compare, and how to set up the synced kind in about a minute.
 excerpt: Screen sharing, calls and sync extensions compared, plus a step-by-step setup and a few ideas for what to put on.
 date: 2026-10-26
+updated: 2026-11-28
 image: watch-youtube-together.jpg
 imageAlt: A group of friends smiling at a video on a laptop
 photo:
   author: Fox
   url: https://www.pexels.com/photo/group-of-people-watching-gray-laptop-computer-1595387/
 cta:
-  title: Watch YouTube together tonight
+  title: Start a YouTube watch party tonight
   text: Add the free extension, open a video, and send the link. Everyone's player stays on the same frame.
 related:
   - how-to-host-a-watch-party-online
@@ -21,7 +22,7 @@ faq:
     a: Yes. Watchbear is free, and everyone signs in with their own Google account. YouTube itself is free with ads.
   - q: Does everyone need YouTube Premium?
     a: No. Premium only removes ads. Guests without it may get ads at different moments, so pause for a few seconds when that happens.
-  - q: Can we watch YouTube together on a phone?
+  - q: Can we watch YouTube with friends on a phone?
     a: Watchbear runs in Chrome on a laptop or desktop, so everyone in the room needs a computer.
   - q: How many people can join a YouTube watch party?
     a: A room holds up to 50 people. For a big group, our guide to [hosting an online watch party](how-to-host-a-watch-party-online.html) has a few tips on keeping things manageable.

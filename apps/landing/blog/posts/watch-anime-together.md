@@ -87,7 +87,7 @@ A skip from anyone moves the whole room. That is what keeps you in sync, but it 
 
 The side panel has text chat and emoji reactions beside the episode, never over the subtitles. Reactions are the fast option for the moments where typing is too slow.
 
-For bigger groups, voice and video chat are built in and free: up to 8 people on camera and microphone at once, in a room of up to 50. Cameras start off every time you join. If you're on voice, wear headphones, or your microphone will send the episode's audio back to everyone.
+For bigger groups, voice and video chat are built in and free, so the side panel replaces a separate video calling app: up to 8 people on camera and microphone at once, in a room of up to 50. Cameras start off every time you join. If you're on voice, wear headphones, or your microphone will send the episode's audio back to everyone.
 
 Two rules keep a long-running show fun:
 
@@ -99,6 +99,8 @@ Two rules keep a long-running show fun:
 A season takes several nights. Watchbear remembers the last thing you watched with a friend and where you stopped. The next time you open the popup, **Pick up where you left off** starts a new party at that spot with one tap and gives you a link to send. The position is stored only in your own browser.
 
 If your group meets on Discord, our post on [Discord watch parties](discord-watch-party.html) covers how to keep the voice channel while the episodes play in sync.
+
+Long distance? The same setup works across time zones. Our guide to [watching movies together long distance](how-to-watch-movies-together-long-distance.html) covers picking a start time that suits both sides.
 
 ## When something goes wrong
 

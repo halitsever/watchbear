@@ -1,11 +1,11 @@
 ---
-title: How to watch YouTube together with friends online
-seoTitle: How to Watch YouTube Together with Friends Online · Watchbear
-description: Three ways to watch YouTube together with friends online, compared. Plus a step-by-step setup for a synced YouTube watch party and ideas for what to put on.
+title: "YouTube watch party: how to watch YouTube together with friends"
+seoTitle: "YouTube Watch Party: How to Watch YouTube Together"
+description: How to host a YouTube watch party with friends. Three ways to watch YouTube together compared, a step-by-step setup in Chrome and ideas for what to put on.
 dek: You can share your screen on a call, or you can give everyone their own player and keep those players in sync. Here's how the options compare, and how to set up the synced kind in about a minute.
-excerpt: Screen sharing, calls and sync extensions compared, plus a step-by-step setup and a few ideas for what to put on.
+excerpt: How to host a YouTube watch party. Screen sharing, calls and sync extensions compared, plus a step-by-step setup and ideas for what to put on.
 date: 2026-10-26
-updated: 2026-11-28
+updated: 2026-11-30
 image: watch-youtube-together.jpg
 imageAlt: A group of friends smiling at a video on a laptop
 photo:
@@ -18,6 +18,8 @@ related:
   - how-to-host-a-watch-party-online
   - long-distance-movie-night-ideas
 faq:
+  - q: Can you do a watch party on YouTube?
+    a: Yes, with a tool on top of YouTube. A watch party extension like Watchbear syncs everyone's own YouTube player, and room sites like Watch2Gether play the video in a shared player. YouTube's own Premieres feature lets viewers watch a creator's new video together in real time, but you can't start one for any video you like.
   - q: Is it free to watch YouTube together with Watchbear?
     a: Yes. Watchbear is free, and everyone signs in with their own Google account. YouTube itself is free with ads.
   - q: Does everyone need YouTube Premium?
@@ -28,9 +30,13 @@ faq:
     a: A room holds up to 50 people. For a big group, our guide to [hosting an online watch party](how-to-host-a-watch-party-online.html) has a few tips on keeping things manageable.
 ---
 
-YouTube is the easiest place to start a watch party. It's free, everyone already knows how it works, and there's something for any kind of night, whether that's a two-hour video essay or a playlist of music videos you haven't thought about since school.
+A YouTube watch party means everyone watches the same video at the same moment, from their own homes, and talks about it as it plays. YouTube is the easiest place to start one. It's free, everyone already knows how it works, and there's something for any kind of night, whether that's a two-hour video essay or a playlist of music videos you haven't thought about since school.
 
 The hard part is getting everyone on the same second and keeping them there.
+
+## Does YouTube have a watch party feature?
+
+Only for creators. [YouTube Premieres](https://support.google.com/youtube/answer/9080341) let a channel schedule a new video so viewers watch it together in real time with a live chat. That works for a creator's own upload. It doesn't let you pick a video and watch it with a few friends. For that you need one of the options below.
 
 ## Three ways to watch YouTube together
 
@@ -46,13 +52,13 @@ Everyone watches the same picture, which solves the timing. The cost is quality.
 
 Each person watches on youtube.com in their own browser, at whatever quality their connection handles. The extension keeps the players together: when anyone plays, pauses or skips, every other player does the same. This is how Watchbear works, and it's the option the rest of this guide sets up. Sites like Watch2Gether take a different route and play the video in a shared player on their own page; our [Watchbear vs Watch2Gether comparison](../watch2gether-alternative) covers when each one fits.
 
-## How to watch YouTube together with Watchbear
+## How to host a YouTube watch party with Watchbear
 
 1. Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn). Your friends need it too, but the invite link walks them through it.
 2. Open the YouTube video you want to watch.
 3. Click the bear icon. The side panel opens next to YouTube with your room ready.
 4. Copy the invite link and send it to your friends. It opens the same video for them and puts them in the room.
-5. Press play. From here, anyone in the room can play, pause or skip, and everyone's video follows.
+5. Press play. From here, anyone in the room can play, pause, skip or change the speed, and everyone's video follows.
 
 The chat sits in Chrome's side panel, beside the page rather than on top of the video. Switch YouTube to theater mode and you get a bigger picture with the conversation still in view.
 
@@ -67,7 +73,7 @@ The chat sits in Chrome's side panel, beside the page rather than on top of the 
 - A cooking video, followed by everyone attempting the recipe on a video call.
 - A trailer night before a big release, so everyone can place their bets.
 
-## Tips for a YouTube watch party
+## Tips for a smooth YouTube watch party
 
 Ads are the most common hiccup. Guests without YouTube Premium may get them at different moments, so whoever sees one says so in the chat and the room waits a few seconds.
 

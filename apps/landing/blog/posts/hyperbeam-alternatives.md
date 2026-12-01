@@ -5,6 +5,7 @@ description: Looking for a Hyperbeam alternative? How its shared cloud browser c
 dek: Hyperbeam runs one browser on its servers and streams it to everyone in the room. Most alternatives work differently, and the difference decides which streaming sites work, who needs an account, and how the picture looks.
 excerpt: A shared cloud browser, a shared player, screen sharing or synced players. Five alternatives to Hyperbeam and the kind of night each one fits.
 date: 2026-11-28
+updated: 2026-12-01
 image: hyperbeam-alternatives.jpg
 imageAlt: Three friends on a grey sofa with drinks and a bowl of popcorn, watching something together
 photo:
@@ -78,6 +79,14 @@ Discord's Watch Together activity plays YouTube inside a voice call, and Go Live
 Watchbear, which we make, is a Chrome extension. Instead of streaming one browser to everyone, it keeps everyone's own player on the same second: you open the film on Netflix, YouTube, Vimeo or most sites with a standard video player, start a room, and send the invite link. Chat, reactions and voice and video chat for up to 8 people sit in Chrome's side panel next to the film, in rooms of up to 50, and none of it costs anything.
 
 The trade-offs are clear: everyone needs Chrome on a computer, a Google sign-in, and their own access to the video, such as their own Netflix account. There is no phone version.
+
+## Kast alternative
+
+Kast is a watch party app built around shared screens and webcams. Its [terms of service](https://kast.gg/terms-of-services) describe desktop, web and mobile apps run by Evasyst, Inc. In April 2025 Amaze [announced an exclusive deal](https://blog.amaze.co/amaze-partners-with-live-current-media/) to operate the Kast software, which it said lets up to 20 people share a screen or camera while another 100 watch.
+
+When we checked on 1 December 2026, [kast.gg](https://kast.gg/) showed only a notice that Kast is joining the Amaze family and an email sign-up. The web app address its old home page linked to no longer resolved, and Kast's App Store page returned "not found". We found no official shutdown notice, but there was no way to start a Kast party.
+
+If you want the same room-style hangout with shared screens, Kosmi is the closest match. If everyone has their own streaming account, Teleparty or Watchbear will keep each person's player in sync instead.
 
 ## Cloud browser or synced players?
 

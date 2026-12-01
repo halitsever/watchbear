@@ -5,6 +5,7 @@ description: Fifteen virtual date ideas for couples in different places, from co
 dek: A video call is the venue, not the date. These ideas give the two of you something to do together, so the evening feels like time spent with each other rather than another catch-up call.
 excerpt: Cooking the same dinner, museum tours, games, reading aloud, a synced film and ten more ideas for a date over video.
 date: 2026-11-28
+updated: 2026-12-01
 image: virtual-date-ideas.jpg
 imageAlt: A man with a glass of red wine on a video call date with a woman on his laptop screen
 photo:
@@ -109,6 +110,15 @@ Step outside at the same moment for a sunset, a sunrise or the moon, even if it 
 ### 15. Do nothing together
 
 Some of the best dates are just company: both of you reading, working on a hobby or tidying up with the call open. It is the closest thing to being in the same room.
+
+## Things to do long distance
+
+Most of the ideas above suit any couple on a video call. When you live apart for months, it helps to mix a few kinds of things to do long distance, so the relationship isn't only calls:
+
+- **At the same moment.** Cooking the same recipe, a tasting night, a museum tour, an online game, a film in sync or watching the same sky. These come closest to an evening out together.
+- **Carried from one call to the next.** A book you read aloud a chapter at a time, a series you watch an episode of each week, a playlist swap or a trip you plan together. Each call picks up where the last one stopped.
+- **Away from the screen.** Write a letter, send a postcard or post a small parcel with something from where you live. Keep a shared photo album you both add to during the week.
+- **Toward the next visit.** Put the date in both calendars, plan what you will do on the first day, and keep a list of places to go together once you are in the same city.
 
 ## Picking the right one
 

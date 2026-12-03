@@ -1,5 +1,4 @@
 ---
-noindex: true
 title: "Watch party with video chat: see your friends while you watch"
 seoTitle: "Watch Party with Video Chat: See Friends While You Watch · Watchbear"
 description: How to host a watch party with video chat, so you can see and hear your friends while the film plays in sync. Setup, camera etiquette and tips for groups.
@@ -15,8 +14,9 @@ cta:
   title: Watch together, face to face
   text: Add the free extension, start a room, and switch your camera on when you're ready.
 related:
-  - long-distance-movie-night-ideas
-  - how-to-watch-netflix-together-online
+  - is-teleparty-free
+  - discord-watch-party
+  - allow-camera-microphone-chrome
 faq:
   - q: Can you video chat during a watch party?
     a: Yes. Watchbear has voice and video chat built into its side panel, so you can see and hear each other while the film plays in sync. The video tiles sit beside the film, not on top of it.
@@ -24,6 +24,8 @@ faq:
     a: Yes. Voice and video chat are part of Watchbear, which is free. Everyone signs in with their own Google account.
   - q: How many people can be on camera during a watch party?
     a: Up to 8 people can be on voice or camera at the same time. The room itself holds up to 50, and everyone else can follow along in the chat.
+  - q: Can free Teleparty users video chat?
+    a: They can see and hear people who are on camera, but Teleparty only lets Premium members turn on their own camera and microphone. Watchbear's voice and video chat are free for everyone in the room.
   - q: Will people see me as soon as I join a watch party?
     a: No. Your camera starts off every time you join a room, so you decide when to switch it on.
 ---
@@ -69,6 +71,29 @@ Up to 8 people can be on voice or camera at the same time, inside a room that ho
 Watchbear itself is a free install from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn). Everyone in the room needs it, and the invite link sends new guests there first.
 
 > **Tip:** wear headphones whenever your mic is on. Without them, your microphone picks up the film from your speakers and everyone hears it twice, slightly out of step.
+
+## Other ways to video chat during a watch party
+
+Watchbear isn't the only option, and the right one depends on where your group already hangs out.
+
+**Discord.** If your friends live in a Discord server, a voice channel next to the film is easy. Everyone starts the film on their own and someone counts down. The call is solid; the sync is manual, so expect a few "pause, I'm behind" moments. Our [Discord watch party guide](discord-watch-party.html) covers both the voice-channel way and the screen-share way.
+
+**Zoom, FaceTime or Google Meet.** Same idea as Discord: a separate call plus a film each person starts themselves. Fine for a group of two or three who don't mind the call window floating over part of the screen.
+
+**Teleparty.** Teleparty syncs each person's player on its supported services. Its free plan lets you see and hear people who are on camera, but only Premium members can turn on their own camera and microphone, according to Teleparty's support page. We break the plans down in [is Teleparty free?](is-teleparty-free.html)
+
+**Watchbear.** Sync, chat and the call live in one side panel, and voice and video are free for everyone in the room. It's a Chrome extension, so it's a fit when your group watches on laptops or desktops rather than a TV.
+
+## If your camera or microphone won't turn on
+
+Most problems come from Chrome permissions, not the extension.
+
+1. Click the icon at the left of the address bar and check that camera and microphone are set to Allow for the site you're on.
+2. Close other apps that might be holding the camera, like Zoom, Teams or the system camera app. Only one app can use most webcams at a time.
+3. On a Mac, open System Settings, then Privacy & Security, and make sure Chrome is allowed under Camera and Microphone.
+4. Reload the page and switch your camera on again from the side panel.
+
+The full walkthrough, including Windows settings, is in [how to allow camera and microphone in Chrome](allow-camera-microphone-chrome.html).
 
 ## Tips for a watch party with video chat
 

@@ -48,6 +48,11 @@ Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/w
 - [How to use picture-in-picture in Chrome on a computer](https://watchbear.net/blog/picture-in-picture-chrome.html): The Media control button, the right-click menu, Google's extension and automatic picture-in-picture.
 - [Hyperbeam alternatives for watch parties, compared honestly](https://watchbear.net/blog/hyperbeam-alternatives.html): How Hyperbeam's shared cloud browser differs from Kosmi, Watch2Gether, Teleparty, Discord and Watchbear.
 - [Virtual date ideas: 15 things to do together over video](https://watchbear.net/blog/virtual-date-ideas.html): Cooking the same dinner, museum tours, games, reading aloud, a synced film and more for a date over video.
+- [Watch party with video chat: see your friends while you watch](https://watchbear.net/blog/watch-party-with-video-chat.html): How to see and hear your friends during a synced watch party, and how to keep cameras from getting in the way of the film.
+- [Watch party etiquette: 10 rules for watching together online](https://watchbear.net/blog/watch-party-etiquette.html): Pausing, spoilers, mics, cameras and chat. Ten simple rules that make an online watch party nicer for everyone in the room.
+- [Watch party games: 9 games to play during an online movie night](https://watchbear.net/blog/watch-party-games.html): Bingo, predictions, emoji-only rounds and other games that fit in a chat beside the film.
+- [How to watch movies together online with family far away](https://watchbear.net/blog/watch-movies-online-with-family.html): A setup simple enough for grandparents, films that work across ages, and small rituals that turn a call into a family movie night.
+- [How to run a virtual movie night for a remote team](https://watchbear.net/blog/virtual-movie-night-for-remote-teams.html): Picking a film, dealing with time zones and licensing, and setting up a synced room so the whole team watches the same frame.
 
 ## Optional
 

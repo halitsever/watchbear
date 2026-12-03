@@ -60,7 +60,9 @@ Each of you queues up three songs, the host plays them in turn, and you rate eac
 
 ### 10. Cameras on for dinner, off for the film
 
-Eat together on video first, the way you'd sit at a table. When the film starts, switch the cameras off so you're watching the movie instead of each other, and keep voice on for the commentary.
+Eat together on video first, the way you'd sit at a table. When the film starts, switch the cameras off so you're watching the movie instead of each other, and keep voice on for the commentary. Our guide to a [watch party with video chat](watch-party-with-video-chat.html) has the setup.
+
+If the family wants in on movie night too, our guide to [watching movies online with family](watch-movies-online-with-family.html) covers a setup grandparents can manage.
 
 ## Getting the logistics out of the way
 

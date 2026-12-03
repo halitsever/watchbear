@@ -1,5 +1,4 @@
 ---
-noindex: true
 title: How to run a virtual movie night for a remote team
 seoTitle: "Virtual Movie Night for Remote Teams: How to Run One · Watchbear"
 description: "How to run a virtual movie night for a remote team: picking a film, handling time zones and licensing, setting up a synced watch party, and keeping it optional."
@@ -70,6 +69,12 @@ Watchbear keeps everyone's video on the same frame without screen sharing, so th
 A room holds up to 50 people. For a bigger team, split into rooms by time zone or let people choose between two films.
 
 > **Tip:** pick one person to own the pause button. Anyone in the room can pause, and every screen follows, so it helps to agree that breaks go through the host.
+
+### A team invite you can copy
+
+Post it a week ahead, then repost it on the day with the link:
+
+> Team movie night: *film title* (95 min). Thursday 4pm London / 5pm Berlin / 11am New York, during work hours, totally optional. Vote for next month's film in the thread. On the day you'll need Chrome on a laptop and the Watchbear extension, and the link below puts you straight into the room. Cameras start off, chat is in the side panel.
 
 ## Keep it light during the film
 

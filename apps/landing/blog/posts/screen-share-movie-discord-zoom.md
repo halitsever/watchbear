@@ -76,7 +76,7 @@ Everyone else is watching a live feed of one person's screen. Nobody else can pa
 
 A watch party extension takes a different approach. Instead of sending your screen to your friends, it keeps everyone's own player in step. Each person opens the film on their own account in their own browser, at the full quality their connection can handle. The only thing that travels between you is the playback position: playing or paused, and at which second.
 
-[Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a free Chrome extension that works this way. Setting it up takes about a minute:
+[Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a free Chrome extension that works this way. Setting it up takes about a minute:
 
 1. Install Watchbear and open the film you want to watch.
 2. Click the bear. A side panel opens next to the video with your room ready.

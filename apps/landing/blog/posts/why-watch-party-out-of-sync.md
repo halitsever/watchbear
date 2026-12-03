@@ -67,7 +67,7 @@ Without a sync tool, the fix is manual. Pick one person to call a pause, have ev
 
 Every cause above has the same underlying problem: the players run independently, and the only correction is someone noticing the gap. A watch party extension takes that job away from people. It shares the playback position between everyone's player, so a play, pause or skip from anyone in the room applies to all of them.
 
-That's how [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) works. You open a video, click the bear, and send the invite link. Your friends land on the same video, in the same room, and from then on everyone moves together. When someone comes back from the kitchen, one skip back pulls the whole room onto the same frame.
+That's how [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) works. You open a video, click the bear, and send the invite link. Your friends land on the same video, in the same room, and from then on everyone moves together. When someone comes back from the kitchen, one skip back pulls the whole room onto the same frame.
 
 Each person still streams the video straight from the site, at whatever quality their own connection handles. Only the playback position travels between you, so one slow connection doesn't drag down the picture for anyone else. It works on YouTube, Vimeo, Netflix and most sites with a standard video player, and everyone needs their own access to whatever you're watching.
 

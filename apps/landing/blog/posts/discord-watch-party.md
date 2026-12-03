@@ -74,7 +74,7 @@ Because nobody streams their screen, everybody gets the full picture, Netflix in
 
 ### How to set it up with Watchbear
 
-1. Everyone installs [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) in Chrome and signs in with Google.
+1. Everyone installs [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) in Chrome and signs in with Google.
 2. Join your Discord voice channel as usual.
 3. One person opens the film, clicks the bear and chooses **Start a party with this video**.
 4. Copy the invite link from the side panel and paste it into the server's text channel. Anyone who opens it lands on the same film in the room.

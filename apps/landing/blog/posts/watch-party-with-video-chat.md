@@ -68,7 +68,7 @@ Up to 8 people can be on voice or camera at the same time, inside a room that ho
 2. When you want to talk, switch on your microphone or camera in the side panel.
 3. The first time, Chrome asks for permission to use your camera and microphone. Allow it for Watchbear.
 
-Watchbear itself is a free install from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn). Everyone in the room needs it, and the invite link sends new guests there first.
+Watchbear itself is a free install from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn). Everyone in the room needs it, and the invite link sends new guests there first.
 
 > **Tip:** wear headphones whenever your mic is on. Without them, your microphone picks up the film from your speakers and everyone hears it twice, slightly out of step.
 

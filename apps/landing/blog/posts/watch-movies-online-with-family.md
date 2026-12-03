@@ -43,7 +43,7 @@ The first movie night should not also be the first time grandma sees the extensi
 
 ### Do a five-minute rehearsal
 
-Pick a weekday, call your relatives, and install [Watchbear from the Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) together. Pin it to the toolbar so the bear icon is always visible. Then send them an invite link to a short YouTube video and watch it together. Once they've joined a room once, the real night is easy.
+Pick a weekday, call your relatives, and install [Watchbear from the Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) together. Pin it to the toolbar so the bear icon is always visible. Then send them an invite link to a short YouTube video and watch it together. Once they've joined a room once, the real night is easy.
 
 ### Send the link the same way every time
 

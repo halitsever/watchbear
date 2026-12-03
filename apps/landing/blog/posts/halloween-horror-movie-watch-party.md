@@ -75,7 +75,7 @@ If your group can't agree on a streaming service, Night of the Living Dead (1968
 
 Horror depends on timing more than any other genre, so skip the "3, 2, 1, play" countdown. With a watch party extension, each person streams the film in their own browser and the extension keeps every player on the same second.
 
-1. Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn). Everyone needs Chrome on a laptop or desktop and a Google account.
+1. Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn). Everyone needs Chrome on a laptop or desktop and a Google account.
 2. Open the first film on the site you're watching it on.
 3. Click the bear to open the side panel with a room ready.
 4. Send the invite link to the group. It opens the same film and puts each person in the room.

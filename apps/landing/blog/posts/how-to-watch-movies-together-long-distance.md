@@ -48,7 +48,7 @@ A sync extension avoids all of that. Each of you plays the film at full quality 
 
 ### 1. Install Watchbear and sign in
 
-Add Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn), pin the bear to the toolbar, and sign in with Google. Both of you do this once.
+Add Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn), pin the bear to the toolbar, and sign in with Google. Both of you do this once.
 
 ### 2. Start a party on the film
 

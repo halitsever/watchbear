@@ -82,7 +82,7 @@ If nothing above helps, write to Teleparty through its [support page](https://ww
 
 ## If you just need tonight's party to work
 
-Sometimes the best fix is a different tool for the evening. [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a free Chrome extension that does the same core job: it keeps everyone's player on the same second while each person streams from their own account.
+Sometimes the best fix is a different tool for the evening. [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a free Chrome extension that does the same core job: it keeps everyone's player on the same second while each person streams from their own account.
 
 Where it differs:
 

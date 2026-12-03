@@ -91,7 +91,7 @@ If you both have the same video game, play together with the call open on a seco
 
 ### 11. Watch a film in sync
 
-A movie night is the classic virtual date, and it works best when both players stay on the same second and you can see each other's reaction. Each of you opens the film on your own account, and a sync tool keeps the players together. With [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) in Chrome on a computer, either of you can pause, and the video call sits beside the film in the side panel. Our [long-distance movie night ideas](long-distance-movie-night-ideas.html) have ten ways to make that night feel special, and [how to watch movies together long distance](how-to-watch-movies-together-long-distance.html) covers the setup and time zones.
+A movie night is the classic virtual date, and it works best when both players stay on the same second and you can see each other's reaction. Each of you opens the film on your own account, and a sync tool keeps the players together. With [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) in Chrome on a computer, either of you can pause, and the video call sits beside the film in the side panel. Our [long-distance movie night ideas](long-distance-movie-night-ideas.html) have ten ways to make that night feel special, and [how to watch movies together long distance](how-to-watch-movies-together-long-distance.html) covers the setup and time zones.
 
 ### 12. Start a series together
 

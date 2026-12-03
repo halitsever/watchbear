@@ -105,4 +105,4 @@ For a casual night of clips and browsing together, a shared browser or Kosmi-sty
 3. **Does everyone have access?** Sync tools need everyone to have the video. Shared browsers and screen sharing don't.
 4. **Do you want to see each other?** Check whether video chat is free for everyone or only for paying members.
 
-If the answers are "computers, Netflix or YouTube, yes, and yes", [try Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn). If not, one of the others above will fit better, and that is fine.
+If the answers are "computers, Netflix or YouTube, yes, and yes", [try Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn). If not, one of the others above will fit better, and that is fine.

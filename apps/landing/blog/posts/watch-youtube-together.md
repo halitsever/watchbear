@@ -54,7 +54,7 @@ Each person watches on youtube.com in their own browser, at whatever quality the
 
 ## How to host a YouTube watch party with Watchbear
 
-1. Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn). Your friends need it too, but the invite link walks them through it.
+1. Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn). Your friends need it too, but the invite link walks them through it.
 2. Open the YouTube video you want to watch.
 3. Click the bear icon. The side panel opens next to YouTube with your room ready.
 4. Copy the invite link and send it to your friends. It opens the same video for them and puts them in the room.

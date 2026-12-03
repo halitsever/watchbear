@@ -10,7 +10,7 @@ Watchbear: The sweet way to watch together. A free watch party Chrome extension 
 <img src="https://img.shields.io/github/sponsors/halitsever" alt="GitHub Sponsors"/>
 </p>
 <p align="center">
-   <a href="https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn"><b>Get it on the Chrome Web Store</b></a>
+   <a href="https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn"><b>Get it on the Chrome Web Store</b></a>
 </p>
 <p align="center">
 <a align="center" href="https://watchbear.net/support.html">Documentation</a>
@@ -41,7 +41,7 @@ in a side panel right next to the video.
 <img src="https://halitsever-api.vercel.app/api/installation"/>
 </p>
 
-Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn), open a video, start a room and share the room code.
+Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn), open a video, start a room and share the room code.
 
 This repository hosts the [watchbear.net](https://watchbear.net)
 landing page.

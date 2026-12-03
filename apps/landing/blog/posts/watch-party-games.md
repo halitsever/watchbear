@@ -107,6 +107,6 @@ For couples, a running bingo card or a private rating log becomes its own little
 
 Games only work if everyone sees the same moment at the same time. A bingo call that arrives twenty seconds before half the room reaches that scene is a spoiler, not a point.
 
-[Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) keeps every player in the room on the same frame, so a joke or a bingo lands for everyone at once. Anyone can pause or skip, and every screen follows. Chat and emoji reactions sit in a side panel beside the film, and voice chat is there for up to 8 people when you want to argue about plot holes out loud.
+[Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) keeps every player in the room on the same frame, so a joke or a bingo lands for everyone at once. Anyone can pause or skip, and every screen follows. Chat and emoji reactions sit in a side panel beside the film, and voice chat is there for up to 8 people when you want to argue about plot holes out loud.
 
 If you're new to hosting, start with our guide to [hosting an online watch party](how-to-host-a-watch-party-online.html), then add one game from this list on your second night.

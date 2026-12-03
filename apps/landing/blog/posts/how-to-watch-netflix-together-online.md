@@ -60,7 +60,7 @@ You can host a watch party on Netflix in five steps.
 
 ### 1. Install the extension
 
-Add Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) and pin the bear to your toolbar.
+Add Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) and pin the bear to your toolbar.
 
 ### 2. Open the title on Netflix
 

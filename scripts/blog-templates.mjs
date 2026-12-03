@@ -1,7 +1,7 @@
 /** HTML for the blog index and post pages. Output mirrors the hand-written landing pages. */
 
 export const SITE = "https://watchbear.net";
-const CHROME_URL = "https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn";
+const CHROME_URL = "https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn";
 
 const BLOG = {
   title: "Watchbear Blog · Watch Party Guides and Movie Night Ideas",

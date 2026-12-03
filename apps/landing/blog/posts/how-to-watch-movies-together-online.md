@@ -75,7 +75,7 @@ For anything longer than a clip, the extension wins. The one case where screen s
 
 ### 1. Add the extension
 
-Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn), pin the bear to your toolbar, and sign in with Google.
+Install Watchbear from the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn), pin the bear to your toolbar, and sign in with Google.
 
 ### 2. Open the film
 

@@ -49,7 +49,7 @@
   }
 
   var CHROME_STORE_URL =
-    "https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn";
+    "https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn";
 
   /** Blog pages load this as ../nav.js, so links resolve against the script's folder, not the page's. */
   var BASE = document.currentScript ? document.currentScript.src : location.href;

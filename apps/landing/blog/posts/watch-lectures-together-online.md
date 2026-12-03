@@ -51,7 +51,7 @@ Some course platforms use custom video players, and support for those varies by 
 ## How to set up a study session
 
 1. Agree on the lecture a day ahead and post the link in your group chat, along with a start time.
-2. Everyone installs [Watchbear from the Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) if they haven't already.
+2. Everyone installs [Watchbear from the Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) if they haven't already.
 3. The host opens the lecture page and clicks the bear icon. The side panel opens with a room ready.
 4. The host copies the invite link and sends it to the group. It opens the same lecture and puts each person in the room.
 5. Turn on voice chat. Up to 8 people can be on voice at once, which covers most study groups, and speaking indicators show who's talking.

@@ -106,7 +106,7 @@ It depends on what your group watches and how it talks.
 
 ## A free option with video chat
 
-If the main reason you're looking at Premium is voice and video chat, [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a Chrome extension where calls are free for everyone in the room.
+If the main reason you're looking at Premium is voice and video chat, [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a Chrome extension where calls are free for everyone in the room.
 
 | | Teleparty free | Teleparty Premium | Watchbear |
 | --- | --- | --- | --- |

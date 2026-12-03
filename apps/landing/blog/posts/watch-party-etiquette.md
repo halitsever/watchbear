@@ -98,4 +98,4 @@ On a couch, a lot of this sorts itself out. You can see who got up for a drink, 
 
 The tools help too. When every player in the room stays on the same frame, you don't need the "3, 2, 1, play" ritual or a running argument about who's ahead. If your group still sees drift, our post on [why a watch party goes out of sync](why-watch-party-out-of-sync.html) explains the usual causes.
 
-If you're hosting for the first time, start with our guide to [hosting an online watch party](how-to-host-a-watch-party-online.html). It walks through installing [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) and setting up a room, and what to do when someone's video won't load.
+If you're hosting for the first time, start with our guide to [hosting an online watch party](how-to-host-a-watch-party-online.html). It walks through installing [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) and setting up a room, and what to do when someone's video won't load.

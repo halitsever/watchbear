@@ -55,7 +55,7 @@ For comparison, Teleparty lists Crunchyroll as a Premium service on its [support
 
 ### 1. Install Watchbear
 
-Everyone adds [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) to Chrome on a computer and signs in with Google. Phones and tablets can't join.
+Everyone adds [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) to Chrome on a computer and signs in with Google. Phones and tablets can't join.
 
 ### 2. Open the first episode and start a party
 

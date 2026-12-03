@@ -61,7 +61,7 @@ If it's a team event, consider holding it during working hours. Asking people to
 
 Watchbear keeps everyone's video on the same frame without screen sharing, so the film plays at full quality on every screen. Here's the setup:
 
-1. Share the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn) link a day before. Everyone needs Chrome on a laptop or desktop and a Google account to sign in, personal or work, depending on what your company allows.
+1. Share the [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) link a day before. Everyone needs Chrome on a laptop or desktop and a Google account to sign in, personal or work, depending on what your company allows.
 2. On the day, the host opens the film's page and clicks the bear icon. The side panel opens with a room ready.
 3. Post the invite link in the team channel ten minutes before the start. The link opens the same video and puts each person into the room.
 4. Press play once most people are in. Anyone who arrives late joins at the point the room has reached.

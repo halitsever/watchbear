@@ -2,7 +2,7 @@
 
 > Watchbear is a free Chrome extension for watch parties. It keeps video playback in sync for everyone in a room on YouTube, Netflix, Vimeo and most sites with a standard video player, with live chat, reactions, and free voice and video chat in a side panel.
 
-Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn. Start a room on a video, share the room code, and friends join after signing in with a free Google account.
+Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn. Start a room on a video, share the room code, and friends join after signing in with a free Google account.
 
 ## Docs
 
@@ -56,5 +56,5 @@ Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/w
 
 ## Optional
 
-- [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn): extension listing
+- [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn): extension listing
 - [Blog feed](https://watchbear.net/blog/feed.xml): RSS feed of new posts

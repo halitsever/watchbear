@@ -1,5 +1,4 @@
 ---
-noindex: true
 title: "Watch party etiquette: 10 rules for watching together online"
 seoTitle: "Watch Party Etiquette: 10 Rules for Watching Online · Watchbear"
 description: "Watch party etiquette for online movie nights: ten simple rules about pausing, spoilers, chat, mics and cameras that keep the whole room happy and in sync."
@@ -84,6 +83,14 @@ Send the invite link early. In Watchbear, the link opens the same video for each
 Keep the group a sensible size. A Watchbear room holds up to 50 people, and up to 8 of them can be on voice or camera at the same time. For a big group, keep voice to a few people and let everyone else use the chat.
 
 Leave room for a debrief. Ten minutes after the credits is often the best part of the night, so don't end the call the second the film finishes.
+
+## A message that sets the rules without a lecture
+
+Nobody reads a list of ten rules before a movie night. One short message from the host covers the ones that matter:
+
+> Film starts 9pm UK / 4pm New York. Link: *invite link*. Join ten minutes early so we start on time. Pausing is fine, just say so in the chat. Mics muted unless you're talking, cameras up to you. No spoilers for the people who haven't seen it.
+
+If your group uses voice or cameras, our guide to a [watch party with video chat](watch-party-with-video-chat.html) has the setup and a few tips for keeping faces from taking over the film.
 
 ## Why online watch parties need their own etiquette
 

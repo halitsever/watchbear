@@ -1,5 +1,4 @@
 ---
-noindex: true
 title: "Watch party games: 9 games to play during an online movie night"
 seoTitle: "Watch Party Games: 9 Games for an Online Movie Night · Watchbear"
 description: "Nine watch party games for online movie nights: bingo, predictions, emoji-only rounds, quote quizzes and more, with rules that fit in a chat beside the film."
@@ -77,6 +76,20 @@ Whenever someone spots a plot hole, they type "hole" in the chat with a timestam
 ### 9. The trailer gamble
 
 Can't agree on a film? Watch three trailers back to back, then everyone votes on which film they expect to be best. The winner gets watched, and anyone who voted for it earns a point if the group rates it highly at the end.
+
+## Bingo squares to start with
+
+Making cards is half the fun, but a first-time group moves faster with a list to pick from. Each person chooses 16 squares and arranges them in their own order, so no two cards match.
+
+**Horror:** the phone has no signal, a mirror scare, someone says "let's split up", the dog notices first, a car won't start, a flashlight flickers, a character goes into the basement alone, the "it's over" moment that isn't.
+
+**Action:** a slow walk away from an explosion, a countdown stopped with one second left, a villain explains the plan, someone says "we've got company", a fight in a moving vehicle, the hero gets a phone call mid-fight, a sidekick hacks something in seconds.
+
+**Romantic comedy:** a meet-cute involving spilled coffee, a run through an airport or a station, a makeover scene, a best friend with the best lines, a misunderstanding that one honest sentence would fix, a big speech in front of strangers, rain at the worst moment.
+
+**Holiday film:** a character who "doesn't do Christmas", snow arriving right on cue, a small town with a festival, a family argument at dinner, a last-minute gift, a choir or carol scene.
+
+**Series finale or binge night:** a flashback to the first episode, a character returns, someone dies off screen, a wedding, a time jump, a final shot of an empty room.
 
 ## Games for different groups
 

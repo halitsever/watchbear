@@ -82,7 +82,7 @@ Because nobody streams their screen, everybody gets the full picture, Netflix in
 
 > **Wear headphones.** With Discord voice open and the film playing on speakers, your microphone sends the film back into the channel, slightly delayed. Headphones fix it.
 
-You can also drop Discord for the night. Watchbear's side panel has text chat, emoji reactions and voice and video chat for up to 8 people at once, in a room of up to 50.
+You can also drop Discord for the night. Watchbear's side panel has text chat, emoji reactions and [voice and video chat](watch-party-with-video-chat.html) for up to 8 people at once, in a room of up to 50.
 
 ## Which option to use
 

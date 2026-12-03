@@ -1,5 +1,4 @@
 ---
-noindex: true
 title: How to watch movies together online with family far away
 seoTitle: How to Watch Movies Together Online with Family Far Away · Watchbear
 description: "How to watch movies together online with family in other cities: a setup grandparents can manage, films that work for every age, and a movie night that sticks."
@@ -56,6 +55,14 @@ For relatives who like instructions, three lines on a sticky note next to the co
 
 > **Tip:** anyone in the room can pause, and every screen pauses with them. Tell grandpa that's fine. If he needs a cup of tea, he presses pause and the whole family waits.
 
+### Send one message the whole family can follow
+
+Post the same short message in the family chat before every movie night, so nobody has to remember last time's instructions:
+
+> Movie night Sunday at 7pm (your time), we're watching *the film*. On the laptop, open Chrome and click this link: *invite link*. If it asks you to add Watchbear, click Add to Chrome, then open the link again. Sign in with your Google account. Headphones help if you want to talk.
+
+Pin it, and the next time only the date, the film and the link change.
+
 ## Pick films that work across ages
 
 The trick with a mixed-age audience is finding something the adults actually enjoy and the kids don't get bored of. A few reliable options:
@@ -92,3 +99,10 @@ Our list of [long-distance movie night ideas](long-distance-movie-night-ideas.ht
 ## If something goes wrong
 
 Most problems on family nights come from someone being on the wrong page or a video that buffered. Skip back a few seconds: a skip moves every player in the room, so everyone lands on the same frame again. If one household is still off, ask them to reload the page and open the invite link again. Our guide to [hosting an online watch party](how-to-host-a-watch-party-online.html) covers a few more fixes for the first night.
+
+A few problems come up again and again on family nights:
+
+- **No sound in one house.** The browser tab is muted or the laptop's volume is down. Right-click the tab and check it isn't muted.
+- **The camera won't switch on.** Chrome needs permission the first time. Our guide to [allowing camera and microphone in Chrome](allow-camera-microphone-chrome.html) walks through it on Windows and Mac.
+- **"Not available in your country."** Streaming catalogs differ between countries, so a film the kids can see may not exist on grandma's account abroad. Check the title on every household's account the day before.
+- **Echo on the call.** One house has the film playing through speakers while their microphone is on. Headphones, or muting that microphone during the film, fixes it.

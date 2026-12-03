@@ -68,9 +68,9 @@ Chat lives in the side panel, so messages never cover the film, and emoji reacti
 
 - Post the start time in everyone's time zone. "9pm" doesn't mean much to a group spread across three countries.
 - Check availability before you choose. Streaming catalogs differ by country, so a film one friend can watch may be missing for another.
-- Agree on a pause rule. Since anyone can pause, ask people to say "brb" in the chat before they stop the film for a snack.
+- Agree on a pause rule. Since anyone can pause, ask people to say "brb" in the chat before they stop the film for a snack. Our [watch party etiquette](watch-party-etiquette.html) post covers the rest of the house rules.
 - Wear headphones if you're on voice. Otherwise your mic picks up the film's audio and everyone hears it twice.
-- A room holds up to 50 people, so a club or a whole class fits. In a group that size, keep voice for a few people and let everyone else use the chat.
+- A room holds up to 50 people, so a club or a whole class fits. In a group that size, keep voice for a few people and let everyone else use the chat. Hosting for coworkers? See our guide to a [virtual movie night for remote teams](virtual-movie-night-for-remote-teams.html).
 
 ## When something goes wrong
 
@@ -90,4 +90,4 @@ On YouTube, guests without Premium can get ads at different moments. Pause until
 
 Watchbear works on YouTube, Vimeo and most sites with a standard video player. Some streaming services use custom, DRM-protected players, and support for those varies by site.
 
-Once the setup is out of the way, the only real decision left is the film. If you're stuck, our [long-distance movie night ideas](long-distance-movie-night-ideas.html) have a few themes to steal.
+Once the setup is out of the way, the only real decision left is the film. If you're stuck, our [long-distance movie night ideas](long-distance-movie-night-ideas.html) have a few themes to steal, and our [watch party games](watch-party-games.html) give the chat something to do.

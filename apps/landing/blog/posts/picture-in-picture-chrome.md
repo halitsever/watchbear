@@ -1,10 +1,11 @@
 ---
 title: How to use picture-in-picture in Chrome on a computer
 seoTitle: "Picture in Picture in Chrome: How to Use It on Any Video"
-description: How to use picture-in-picture in Chrome with the media control button, the right-click menu or Google's extension, and how automatic picture-in-picture works.
+description: How to use picture-in-picture in Chrome and on a Chromebook, with the media control button, the right-click menu, Google's extension or automatic mode.
 dek: Chrome can float a video in a small window on top of everything else, without any extension. Here are the three ways to start it, how the automatic version works, and what to do when the option is missing.
 excerpt: The media control button, the right-click menu, Google's extension and automatic picture-in-picture, with the settings that control them.
 date: 2026-11-28
+updated: 2026-12-08
 image: picture-in-picture-chrome.jpg
 imageAlt: A laptop playing a film on a small tray table on a bed, with a lamp and a snowy window behind it
 photo:
@@ -25,6 +26,8 @@ faq:
     a: A permission that lets a site move its video into a floating window by itself when you switch away from the tab. It only works on sites whose developers support it, and you can allow or block it per site.
   - q: Why is picture-in-picture not showing in Chrome?
     a: The site's player may not offer it, a video has to be playing for the media control button to appear, or the site may block it. Try the right-click menu or Google's extension, and update Chrome.
+  - q: Does picture-in-picture work on a Chromebook?
+    a: Yes, for videos in Chrome. Chrome on a Chromebook has the same right-click option, and Google's Picture-in-Picture Extension installs there from the Chrome Web Store like on any computer.
   - q: Does picture-in-picture work on YouTube in Chrome?
     a: Yes. Start the video, then use the Media control button, or right-click the video twice so Chrome's own menu appears instead of YouTube's, and choose Picture in picture.
 ---
@@ -69,6 +72,10 @@ To change your answer later:
 4. Choose whether sites can enter picture-in-picture automatically.
 
 You can also switch it for a single site from the **Page info** icon on the left of the address bar.
+
+## Picture-in-picture on a Chromebook
+
+Chrome on a Chromebook is the same browser, so the right-click menu from Way 2 works there, and Google's extension from Way 3 installs the same way, shortcut included. The floating window stays on top of other windows, and you can drag it to any corner of the screen.
 
 ## When the option is missing
 

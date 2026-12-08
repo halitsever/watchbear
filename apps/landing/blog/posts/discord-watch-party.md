@@ -96,7 +96,7 @@ You can also drop Discord for the night. Watchbear's side panel has text chat, e
 | Phones | Yes, Discord's FAQ covers mobile | Depends on the Discord app | No, Chrome on a computer |
 | Everyone needs access to the video | No, it's YouTube | No | Yes |
 
-Short version: YouTube clips, use Watch Together. A file only you have, use Go Live. A film from a streaming service, use an extension and keep Discord for voice. If you are weighing tools outside Discord as well, our [Hyperbeam alternatives](hyperbeam-alternatives.html) roundup compares five of them.
+Short version: YouTube clips, use Watch Together. A file only you have, use Go Live. A film from a streaming service, use an extension and keep Discord for voice. If you are weighing tools outside Discord as well, our [Hyperbeam alternatives](hyperbeam-alternatives.html) roundup compares five of them. Running an anime night for a server? [Watch anime together online](watch-anime-together.html) covers subs and dubs per person and keeping a whole season in sync.
 
 ## A Netflix watch party on Discord, step by step
 

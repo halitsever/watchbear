@@ -1,10 +1,11 @@
 ---
 title: Is Teleparty free? What the free plan and Premium include
-seoTitle: "Is Teleparty Free? Free Plan vs Premium Explained"
+seoTitle: "Is Teleparty Free? Free vs Premium ($6.59 a Month) Compared"
 description: Is Teleparty free? What the free plan covers, what a Teleparty Premium subscription adds and costs, who needs to pay in a party, and how to cancel it.
 dek: Teleparty has a free plan, and for a lot of groups it is enough. Premium adds services, voice and video chat and some extras. Here is exactly what each plan includes, taken from Teleparty's own support page.
 excerpt: What the free plan covers, what Premium adds and costs, who in a party needs it, and how to cancel.
 date: 2026-11-28
+updated: 2026-12-08
 image: is-teleparty-free.jpg
 imageAlt: A laptop on a wooden desk showing the red Netflix logo on a black screen
 photo:
@@ -54,7 +55,7 @@ The party size limit is the same for everyone: Teleparty says up to 1,000 people
 
 ### More streaming services
 
-Premium lets you host parties on Crunchyroll, Paramount+ and ESPN+, in addition to the free services. In Teleparty's words, Premium allows "unlimited watch parties on ALL of our supported streaming services."
+Premium lets you host parties on Crunchyroll, Paramount+ and ESPN+, in addition to the free services. In Teleparty's words, Premium allows "unlimited watch parties on ALL of our supported streaming services." If anime is the main reason you are looking, our guide to [watching anime together](watch-anime-together.html) covers subs, dubs and skipping openings in a group.
 
 ### Voice and video chat
 

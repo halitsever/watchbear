@@ -1,10 +1,11 @@
 ---
 title: Teleparty not working? Why it happens and how to fix it
-seoTitle: "Teleparty Not Working? Fixes and What to Try Next"
-description: Teleparty not working? The fixes Teleparty recommends, common causes like unsupported browsers and Premium-only services, and what to try if it still fails.
+seoTitle: "Teleparty Not Working? 9 Fixes to Try in Order (2026)"
+description: "Teleparty not working? 9 fixes in the order worth trying: reinstall, the right video page, the TP button, browser, plan, region, ad blockers and VPNs."
 dek: Most Teleparty problems come down to a handful of causes, and Teleparty's own support page lists the first fixes to try. Here they are in order, plus the limits that look like bugs but aren't.
 excerpt: The fixes Teleparty recommends, the usual causes like browsers and Premium-only services, and what to try if it still won't start.
 date: 2026-11-28
+updated: 2026-12-08
 image: teleparty-not-working.jpg
 imageAlt: A teenager on a leather sofa throwing up his hands in frustration at a laptop
 photo:
@@ -25,6 +26,10 @@ faq:
     a: No. Teleparty's support page lists Chrome, Microsoft Edge, Safari and Opera, and says Firefox and Internet Explorer are not supported.
   - q: Why can't I turn on my camera in Teleparty?
     a: Camera and microphone are Premium features in Teleparty. Free users can see and hear Premium users but can't turn on their own. If you are on Premium and it still fails, check that Chrome has permission to use your camera on that site.
+  - q: Is Teleparty down right now?
+    a: Teleparty's support page doesn't link a status page. If a party fails for one person, work through the fixes above, since an old extension version or an unsupported browser is far more common than an outage. If it fails for everyone on every title even after a reinstall, write to Teleparty through its support page.
+  - q: Why is Teleparty not working on Disney Plus?
+    a: Disney+ is on Teleparty's free plan, so a Premium limit is not the cause. Check that everyone has the latest extension, that the episode is playing on a Disney+ watch page, and that the title is available in each person's country.
   - q: How do I contact Teleparty support?
     a: Contact Teleparty through its [support page](https://www.teleparty.com/support) when a problem continues after reinstalling.
 ---
@@ -72,9 +77,11 @@ A watch party doesn't send the video to anyone. Each person streams it from thei
 
 For Netflix errors in Teleparty's Android app, its support page suggests restarting the app and selecting the video again, resetting your Netflix password because household restrictions can interfere, and trying a different network or mobile data.
 
-## 8. Rule out other extensions
+## 8. Rule out ad blockers, other extensions and VPNs
 
 This one isn't from Teleparty's page, it is general Chrome advice. Extensions that change how pages load, such as ad blockers or script blockers, can get in the way of any extension that reads a video player. Open the video in a window where those are turned off and try again. If the party works, turn them back on one at a time to find the culprit.
+
+A VPN or proxy can cause similar trouble. It can show a friend a different country's catalog, or slow the connection that keeps the party in sync. Turn it off for the evening and reload the video page.
 
 ## 9. Contact Teleparty
 

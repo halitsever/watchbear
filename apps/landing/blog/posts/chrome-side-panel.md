@@ -14,8 +14,8 @@ cta:
   title: Chat in the panel, film in the tab
   text: Watchbear keeps a watch party's chat, reactions and video call in Chrome's side panel. Add the free extension and open any video.
 related:
+  - picture-in-picture-chrome
   - allow-camera-microphone-chrome
-  - how-to-host-a-watch-party-online
 faq:
   - q: What is the side panel in Chrome?
     a: A column that opens beside the web page on a computer. Google's help page lists the reading list, bookmarks, history, Google Lens and reading mode among what it can show, and extensions can add their own panels.
@@ -76,6 +76,8 @@ Hover over the edge of the panel between it and the page, hold the drag handle a
 ## Close the side panel
 
 Select **Close** (the X) at the top right of the panel. If it keeps coming back, check whether a pinned toolbar icon or an extension is opening it, and unpin that icon.
+
+If what you want is a video that stays on screen while you work in another tab or app, the side panel is the wrong tool. Use [picture-in-picture in Chrome](picture-in-picture-chrome.html), which floats the video in a small window on top of everything.
 
 ## How Watchbear uses the side panel
 

@@ -70,6 +70,7 @@ Hardware acceleration depends on your graphics driver, and drivers have bugs. Tu
 - Video that shows as a black, green or frozen frame while the sound keeps playing.
 - Flickering, tearing or garbled blocks on pages or in video.
 - Chrome freezing or crashing while a video loads.
+- A black or stuttering video in a [picture-in-picture](picture-in-picture-chrome.html) window.
 
 If the problem disappears with acceleration off, the cause is somewhere between Chrome and your graphics driver. Update the driver, turn acceleration back on, and test again. Leaving it off for good is a trade: everything still works, but the processor works harder, and a laptop may run warmer and lose battery faster during a long film.
 

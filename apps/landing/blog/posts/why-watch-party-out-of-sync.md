@@ -59,7 +59,7 @@ A laptop that dims and sleeps in the middle of a film, or a tab closed by accide
 
 ### When it happens mid-film
 
-If you're using a sync tool, skip back a few seconds. A skip moves every player in the room, so everyone lands on the same frame again. If one person is still off after that, have them reload the page and rejoin the room.
+If you're using a sync tool, skip back a few seconds. A skip moves every player in the room, so everyone lands on the same frame again. If one person is still off after that, have them reload the page and rejoin the room. When the party will not start at all, that is a different problem: for Teleparty, see [Teleparty not working? 9 fixes to try in order](teleparty-not-working.html).
 
 Without a sync tool, the fix is manual. Pick one person to call a pause, have everyone read out their timestamp, and scrub to the slowest one. Then count down again and hope it holds longer this time. It works, but it's tedious, and you'll probably do it more than once.
 

@@ -48,7 +48,7 @@ Go to the page where the video plays, like a YouTube video or a Vimeo link. Watc
 
 ### 3. Click the bear
 
-The Watchbear side panel opens next to the video with a room ready. Sign in with Google if it asks.
+The Watchbear [side panel](chrome-side-panel.html) opens next to the video with a room ready. Sign in with Google if it asks.
 
 ### 4. Send the invite link
 

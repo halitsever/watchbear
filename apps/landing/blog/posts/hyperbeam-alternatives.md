@@ -68,7 +68,7 @@ If what you liked about Hyperbeam was hanging out in a room and passing things a
 
 ### Teleparty: the streaming-service specialist
 
-Teleparty is an extension that keeps each person's own player in sync on a named list of services. Its free plan covers Netflix, Disney+, Hulu, Prime Video, YouTube and HBO Max, and Premium adds more services plus your own camera and microphone. Parties can be very large. We cover its plans in [is Teleparty free?](is-teleparty-free.html) and compare it with Watchbear on the [Teleparty alternative page](../teleparty-alternative.html).
+Teleparty is an extension that keeps each person's own player in sync on a named list of services. Its free plan covers Netflix, Disney+, Hulu, Prime Video, YouTube and HBO Max, and Premium adds more services plus your own camera and microphone. Parties can be very large. We cover its plans in [is Teleparty free?](is-teleparty-free.html) and compare it with Watchbear on the [Teleparty alternative page](../teleparty-alternative.html). If it will not load or sync, see [Teleparty not working](teleparty-not-working.html).
 
 ### Discord: if your group already lives there
 

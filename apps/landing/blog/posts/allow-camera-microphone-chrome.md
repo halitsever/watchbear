@@ -1,10 +1,11 @@
 ---
 title: How to allow camera and microphone access in Chrome
-seoTitle: "How to Allow Camera Access on Chrome (and the Mic)"
-description: How to allow camera and microphone access on Chrome for one site or all sites, undo a block, pick a device, and fix the computer setting that overrides it.
+seoTitle: "How to Allow Camera and Mic Access on Chrome: PC, Android, iPhone"
+description: Allow camera and microphone access on Chrome for one site or all, on a computer, Android or iPhone. Undo a block and fix the system setting that overrides it.
 dek: Clicked Don't allow by mistake, or your camera works everywhere except in Chrome? There are three layers that can block it, and Chrome only controls two of them. Here they are in the order to check.
 excerpt: The permission prompt, Chrome's site settings and your computer's own privacy setting, in the order to check them, plus picking the right camera and mic.
 date: 2026-11-28
+updated: 2026-12-08
 image: allow-camera-microphone-chrome.jpg
 imageAlt: A man on a video call on a laptop, gesturing toward the people on his screen
 photo:
@@ -23,6 +24,12 @@ faq:
     a: The same way as the camera, under Settings, Privacy and security, Site settings, Microphone. You can also click the icon to the left of the address bar on the site and switch Microphone on there.
   - q: Why does Chrome not ask for camera permission?
     a: Either you already answered for that site, so Chrome remembers it, or your computer's privacy settings block Chrome from the camera. Check the site in Chrome's site settings first, then the camera setting in Windows or macOS.
+  - q: How do I unblock the camera on Chrome?
+    a: Open chrome://settings/content/camera, find the site under Not allowed to use your camera and change it to Allow, or delete the entry so the site asks again. Reload the page afterwards. The microphone has its own page at chrome://settings/content/microphone.
+  - q: Why is the camera disabled for Chrome?
+    a: Either your computer's privacy settings block Chrome from the camera, or Chrome is managed by a workplace or school and the administrator set the camera policy. In the first case turn Chrome on under Camera in Windows or macOS privacy settings. In the second only the administrator can change it.
+  - q: How do I allow camera access on Chrome on Android or iPhone?
+    a: On Android, tap More, Settings, Site settings, Camera, and change the site under Blocked to Allow. On iPhone and iPad, turn on Camera for Chrome in the Settings app first, then answer the prompt on the site.
   - q: How do I choose which camera or microphone Chrome uses?
     a: In Settings, Privacy and security, Site settings, open Camera or Microphone and pick the device from the drop-down at the top. Many video call sites also let you switch devices inside the call.
   - q: Can a site record me after I allow the camera?
@@ -35,7 +42,9 @@ Video calls, voice chat, online meetings and watch parties with cameras all need
 2. Chrome's **default** for all sites is set to block.
 3. Your computer's own **privacy setting** blocks Chrome from the camera or microphone, so nothing in Chrome can fix it.
 
-The steps below follow that order. They come from Google's help page on [using your camera and microphone in Chrome](https://support.google.com/chrome/answer/2693767), checked on 28 November 2026, and apply to Chrome on a computer.
+**Quick answer:** on a computer, paste `chrome://settings/content/camera` into the address bar (or `chrome://settings/content/microphone` for the mic), find the site under **Not allowed to use your camera** and change it to **Allow**. Then reload the site. If the camera is allowed and still shows nothing, the block is in your computer's settings ([step 5](#5-allow-chrome-in-your-computers-settings)).
+
+The steps below follow the order above. They come from Google's help page on [using your camera and microphone in Chrome](https://support.google.com/chrome/answer/2693767), checked on 8 December 2026. Steps 1 to 5 are for Chrome on a computer; [Android](#on-an-android-phone-or-tablet) and [iPhone and iPad](#on-an-iphone-or-ipad) have their own sections below.
 
 ## 1. Answer the prompt
 
@@ -52,9 +61,9 @@ Google's page adds a detail worth knowing: an allowed site can start recording w
 If you picked Never allow, or closed the prompt, Chrome won't ask again. Change it yourself:
 
 1. Click **More** (three dots, top right), then **Settings**.
-2. Open **Privacy and security**, then **Site settings**.
+2. Open **Privacy and security**, then **Site settings**. Pasting `chrome://settings/content/camera` into the address bar skips these first two steps.
 3. Under **Permissions**, choose **Camera** or **Microphone**.
-4. Find the site under **Not allowed to use your camera** (or microphone), select it and change the permission to **Allow**.
+4. Find the site under **Not allowed to use your camera** (or microphone), select it and change the permission to **Allow**. To make the site ask again instead, select **Delete** next to it.
 
 There is a quicker route while you are on the site: click the icon to the left of the address bar and switch Camera or Microphone on in the panel that opens. Reload the page afterwards.
 
@@ -77,9 +86,28 @@ If Chrome shows the permission as allowed and the camera still shows nothing, th
 
 macOS may ask you to quit Chrome for the change to take effect. Do that, or restart Chrome yourself.
 
-## Still not working?
+## On an Android phone or tablet
 
-Google's troubleshooting steps, shortened:
+Chrome for Android uses the same prompt: **Allow while visiting the site**, **Allow this time** or **Never allow**. To undo a block:
+
+1. Open Chrome and tap **More** (three dots, right of the address bar), then **Settings**.
+2. Tap **Site settings**, then **Camera** or **Microphone**.
+3. Make sure **Sites can ask for your camera** (or microphone) is selected, not **Don't allow sites to use your camera**.
+4. If the site is listed under **Blocked**, tap it and choose **Allow**.
+
+If Chrome itself has no access to the camera or microphone, Google's page points to Android's app permissions: allow both for Chrome in the phone's Settings app.
+
+## On an iPhone or iPad
+
+On iOS the system decides first. If Chrome has no camera access in the Settings app, Google notes that sites may not even show the prompt.
+
+1. Open the **Settings** app, tap **Apps**, then **Chrome**, and turn on **Camera** and **Microphone**.
+2. Go back to Chrome, open the site and answer the prompt with **Allow while visiting the site** or **Allow this time**.
+3. To change your answer later, tap the camera or microphone icon on the left of the address bar and switch the permission on or off. The icon only appears once you have answered for that site.
+
+## Camera not working on Chrome?
+
+If the permission is allowed everywhere and the picture is still black or frozen, Google's troubleshooting steps, shortened:
 
 - **Not muted?** Check the mute switch on a headset cable and the mute button inside the call.
 - **Another app holding the camera?** Close other call apps and any other tab with a call open. On many computers only one app can use the camera at a time.

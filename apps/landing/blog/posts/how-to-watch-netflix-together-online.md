@@ -50,7 +50,7 @@ A sync extension avoids all of that. Nobody's screen gets shared. Each player st
 
 ## Netflix Party, Teleparty and other options
 
-A lot of people still search for "Netflix Party". That was the name of a popular extension, which is now called Teleparty. If you're comparing tools, our [Watchbear vs Teleparty page](../teleparty-alternative.html) lays out how the two differ, and the [Netflix party page](../netflix-party) shows the setup in three steps with screenshots.
+A lot of people still search for "Netflix Party". That was the name of a popular extension, which is now called Teleparty. If you're comparing tools, our [Watchbear vs Teleparty page](../teleparty-alternative.html) lays out how the two differ, and the [Netflix party page](../netflix-party) shows the setup in three steps with screenshots. If you already use Teleparty and it stopped loading or syncing, our guide to [Teleparty not working](teleparty-not-working.html) goes through nine fixes in order.
 
 Watchbear isn't tied to Netflix. The same room works on YouTube, Vimeo and most sites with a standard video player, so your group can switch from a Netflix film to a YouTube trailer without changing tools.
 
@@ -68,7 +68,7 @@ Go to netflix.com, pick your profile, and start the film or episode so the playe
 
 ### 3. Click the bear and start a room
 
-The Watchbear side panel opens next to Netflix with a room ready. Sign in with Google if it asks.
+The Watchbear [side panel](chrome-side-panel.html) opens next to Netflix with a room ready. Sign in with Google if it asks.
 
 ### 4. Send the invite link
 

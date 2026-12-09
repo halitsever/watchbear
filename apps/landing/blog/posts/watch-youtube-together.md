@@ -60,7 +60,7 @@ Each person watches on youtube.com in their own browser, at whatever quality the
 4. Copy the invite link and send it to your friends. It opens the same video for them and puts them in the room.
 5. Press play. From here, anyone in the room can play, pause, skip or change the speed, and everyone's video follows.
 
-The chat sits in Chrome's side panel, beside the page rather than on top of the video. Switch YouTube to theater mode and you get a bigger picture with the conversation still in view.
+The chat sits in [Chrome's side panel](chrome-side-panel.html), beside the page rather than on top of the video. Switch YouTube to theater mode and you get a bigger picture with the conversation still in view.
 
 > **Watching more than one video?** Ask everyone to set "Follow the host's video" to Auto in the panel. When the host opens the next video, their tabs switch to it on their own.
 

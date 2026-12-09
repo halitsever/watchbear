@@ -175,6 +175,7 @@ ${footer([
   ["../watch-party-extension", "Watch party extension"],
   ["../teleparty-alternative.html", "Watchbear vs Teleparty"],
   ["../watch2gether-alternative", "Watchbear vs Watch2Gether"],
+  ["https://www.producthunt.com/products/watchbear-watch-together-watch-party/launches/watchbear-watch-together-watch-party", "Product Hunt"],
   ["../support.html", "Support"],
   ["../privacy.html", "Privacy Policy"],
 ])}`;
@@ -281,6 +282,7 @@ ${footer([
   ["./", "Blog"],
   ["../netflix-party", "Netflix party"],
   ["../watch-party-extension", "Watch party extension"],
+  ["https://www.producthunt.com/products/watchbear-watch-together-watch-party/launches/watchbear-watch-together-watch-party", "Product Hunt"],
   ["../support.html", "Support"],
   ["../privacy.html", "Privacy Policy"],
 ])}`;

@@ -120,7 +120,8 @@ main td a {
 .block p {
   margin: 0 0 14px;
 }
-.block ul {
+.block ul,
+.block ol:not([class]) {
   padding-left: 20px;
   margin: 0 0 14px;
 }

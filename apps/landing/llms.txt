@@ -8,7 +8,7 @@ Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/w
 
 - [Watchbear](https://watchbear.net/): what the extension does, supported sites and FAQ
 - [Teleparty alternative](https://watchbear.net/teleparty-alternative.html): Watchbear vs Teleparty, plus Kosmi, Watch2Gether, SyncUp, Flickcall and GroupTube compared on price, video chat, phones and Netflix
-- [Netflix party](https://watchbear.net/netflix-party): Netflix Party is now called Teleparty; how to host a Netflix watch party with Watchbear in three steps, with a Teleparty comparison
+- [Netflix party](https://watchbear.net/netflix-party): Netflix Party is now called Teleparty; how to host a Netflix watch party with Watchbear in three steps, how to use Teleparty itself, and a comparison
 - [Watch party extension](https://watchbear.net/watch-party-extension): what the Chrome extension does, supported sites and a privacy summary
 - [Watch2Gether alternative](https://watchbear.net/watch2gether-alternative): Watchbear vs Watch2Gether, a sync extension compared with a shared player, including where Watch2Gether is stronger
 - [Watchbear (Türkçe)](https://watchbear.net/tr/): Turkish home page

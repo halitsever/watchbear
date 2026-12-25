@@ -1,10 +1,11 @@
 ---
-title: How to watch movies together long distance, from setup to start time
-seoTitle: How to Watch Movies Together Long Distance · Watchbear
-description: How to watch movies together long distance as a couple or with friends abroad. What you need, a synced setup, time zones, reminders and series nights.
-dek: The film is the easy part. Time zones, different streaming catalogs and a series you keep restarting are what make long-distance movie nights hard. Here is a setup that handles all three.
-excerpt: What you need, a synced setup with video chat, time zones, reminders, and picking up a series where you stopped last time.
+title: How to watch movies together long distance
+seoTitle: How to Watch Movies Together Long Distance (Free Countdown)
+description: Watch movies together long distance with a sync extension, or use our free shared countdown so you both press play at the same second, on any phone or TV.
+dek: Two ways that work. A sync extension keeps two computers on the same second, and a shared countdown gets you both to press play together on anything else, including a phone or a TV.
+excerpt: A free countdown you share by link, a synced setup with video chat, time zones, and picking up a series where you stopped last time.
 date: 2026-11-28
+updated: 2026-12-25
 image: how-to-watch-movies-together-long-distance.jpg
 imageAlt: A man lying on a bed raising a glass of wine to a woman on a video call on his laptop
 photo:
@@ -24,16 +25,68 @@ faq:
   - q: How do we watch a movie together if we live in different countries?
     a: Check that the film exists in both catalogs before the night, because streaming libraries differ by country. Then agree on a start time in both local times. Watchbear's movie night planner shows the start time on each person's own clock and sends both of you a reminder.
   - q: Can we watch movies together long distance on our phones?
-    a: Not with Watchbear, which runs in Chrome on a laptop or desktop computer only. Both of you need a computer.
+    a: Yes, with a shared countdown. Open the film in the app on each phone, open the same countdown link on both sides, and press play on zero. Watchbear itself keeps players in sync only in Chrome on a laptop or desktop computer.
+  - q: How do we start a movie at the same time in different time zones?
+    a: Send one countdown link instead of a time. The link holds one exact moment, and each of you sees it on your own local clock. Nobody has to work out the time difference.
 ---
 
-Watching a movie together long distance means two players, two internet connections and often two time zones. The film itself is the easy part. The hard parts are getting both of you to the same scene at the same moment, keeping it that way for two hours, and doing it again next week without a planning session.
+Watching a movie together long distance comes down to one problem: getting two players to the same second. How you solve it depends on what you watch on.
 
-This guide is about that setup. If you want ideas for the evening itself, like themes, food and games, our list of [long-distance movie night ideas](long-distance-movie-night-ideas.html) covers those.
+- **Both on a computer with Chrome:** use a sync extension. When one of you pauses or skips, the other player follows. The [setup is below](#setting-it-up-the-first-time).
+- **One of you on a phone, tablet or TV:** extensions don't run there. Use the countdown and press play together.
 
-## What you need
+## Press play at the same time
 
-- **A computer each, with Chrome.** Watchbear is a Chrome extension for laptops and desktops. Phones and tablets can't join a room.
+Pick when to start, then send the link. You both see the same countdown on your own local time, on any phone, tablet or computer. There is nothing to install and no account.
+
+<div id="movie-countdown" class="countdown" hidden>
+<form data-c="setup" novalidate>
+<label>When do you start?
+<select data-c="when-choice">
+<option value="1">In 1 minute</option>
+<option value="2" selected>In 2 minutes</option>
+<option value="5">In 5 minutes</option>
+<option value="15">In 15 minutes</option>
+<option value="time">At a set time</option>
+</select></label>
+<label data-c="time-row" hidden>Date and time on your clock
+<input type="datetime-local" data-c="time" /></label>
+<label>Where is the film now? <span>Leave empty to start from the beginning. After a break, write the position, like 52:10.</span>
+<input type="text" data-c="from" inputmode="text" placeholder="0:00:00" autocomplete="off" /></label>
+<p class="error" data-c="error" role="alert"></p>
+<button type="submit">Make the countdown link</button>
+</form>
+<div class="run" data-c="run" hidden>
+<p data-c="label"></p>
+<p class="big" data-c="big"></p>
+<p class="note" data-c="when"></p>
+<div class="share">
+<input type="text" readonly data-c="link" aria-label="Countdown link" />
+<button type="button" data-c="copy">Copy link</button>
+</div>
+<p class="note" data-c="copied" role="status"></p>
+<p class="note" data-c="clock"></p>
+<label class="beep"><input type="checkbox" data-c="beep" /> Beep on 3, 2, 1</label>
+<button type="button" class="quiet" data-c="again">Took a break? Set a new start</button>
+</div>
+</div>
+<script src="countdown.js" defer></script>
+<noscript><p>The countdown needs JavaScript. Without it, call each other, count down from three and press play on zero.</p></noscript>
+
+To get the closest start:
+
+1. Both of you open the film, let any ads or the studio logos load, and pause at 0:00.
+2. One of you makes the link and sends it. Two minutes is enough for most chats.
+3. Press play on zero, not when you hear the other person do it. A call always arrives a moment late.
+4. Skip the same intros and recaps, or skip none.
+
+After the start, the countdown page turns into a clock that shows where the film should be. If one of you had to buffer, go to that time and you are together again. When you pause for a break, press **Took a break?** and send the new link with the position you stopped at.
+
+A countdown only lines up the start. It can't pause the other person's player or notice when a film falls behind. For that, both of you need a computer and a sync extension. The start time is part of the link itself, so we don't store it.
+
+## What you need for a synced setup
+
+- **A computer each, with Chrome.** Watchbear is a Chrome extension for laptops and desktops. Phones and tablets can't join a room, so use the countdown there.
 - **A Google account each.** That is how you sign in. There is no separate account to make.
 - **Access to the film for both of you.** Each person streams the film from their own account, so you both need to be able to open it. A free video on YouTube or Vimeo works for anyone.
 - **Headphones.** If you talk during the film, your microphone will otherwise pick up the sound and send it back to the other person a moment late.

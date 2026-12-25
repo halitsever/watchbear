@@ -5,6 +5,7 @@ description: "Is your watch party out of sync? The usual reasons videos drift ap
 dek: You all pressed play together, and ten minutes later someone is laughing at a joke nobody else has heard yet. Here's where the drift comes from and what actually stops it.
 excerpt: Buffering, ads, stray pauses and manual countdowns all push friends apart. What causes the drift, and how to stop it for good.
 date: 2026-10-26
+updated: 2026-12-25
 image: why-watch-party-out-of-sync.jpg
 imageAlt: A woman resting her head on her hand, waiting in front of a laptop
 photo:
@@ -61,7 +62,7 @@ A laptop that dims and sleeps in the middle of a film, or a tab closed by accide
 
 If you're using a sync tool, skip back a few seconds. A skip moves every player in the room, so everyone lands on the same frame again. If one person is still off after that, have them reload the page and rejoin the room. When the party will not start at all, that is a different problem: for Teleparty, see [Teleparty not working? 9 fixes to try in order](teleparty-not-working.html).
 
-Without a sync tool, the fix is manual. Pick one person to call a pause, have everyone read out their timestamp, and scrub to the slowest one. Then count down again and hope it holds longer this time. It works, but it's tedious, and you'll probably do it more than once.
+Without a sync tool, the fix is manual. Pick one person to call a pause, have everyone read out their timestamp, and scrub to the slowest one. Then start again together; our [shared countdown](how-to-watch-movies-together-long-distance.html#press-play-at-the-same-time) gives everyone the same zero. It works, but it's tedious, and you'll probably do it more than once.
 
 ### Stop relying on people to notice
 

@@ -608,3 +608,49 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Couple quiz, built on the countdown box */
+.couple-quiz > *,
+.couple-quiz [data-q="shared"] {
+  display: grid;
+  gap: 14px;
+}
+
+.prose .couple-quiz .ask {
+  color: var(--ink);
+  font-size: clamp(20px, 5vw, 26px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.couple-quiz .options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.couple-quiz .options button {
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.couple-quiz .options .right {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.couple-quiz .options .wrong {
+  border-color: var(--danger);
+}
+
+.couple-quiz .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 480px) {
+  .couple-quiz .options {
+    grid-template-columns: 1fr;
+  }
+}

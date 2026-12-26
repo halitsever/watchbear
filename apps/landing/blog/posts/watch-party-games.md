@@ -99,7 +99,7 @@ For families with kids, emoji-only rounds and picture bingo cards work well, sin
 
 For coworkers, keep it low stakes. Predictions and critic ratings are good because nobody has to be loud. Our [virtual movie night for remote teams](virtual-movie-night-for-remote-teams.html) guide covers the rest of the planning.
 
-For couples, a running bingo card or a private rating log becomes its own little tradition. See our [long-distance movie night ideas](long-distance-movie-night-ideas.html) for more.
+For couples, a running bingo card or a private rating log becomes its own little tradition. See our [long-distance movie night ideas](long-distance-movie-night-ideas.html) for more, or skip the film and play [long distance games](long-distance-games.html).
 
 > **Tip:** agree on a "pause word" before the film starts. When someone types it, the host pauses for a scoring check. It saves everyone from talking over the dialogue to ask whether a bingo counts.
 

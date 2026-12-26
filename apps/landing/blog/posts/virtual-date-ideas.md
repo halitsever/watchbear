@@ -1,11 +1,11 @@
 ---
-title: "Virtual date ideas: 15 things to do together over video"
-seoTitle: "15 Virtual Date Ideas for Couples Who Are Apart"
-description: Fifteen virtual date ideas for couples in different places, from cooking the same dinner to museum tours and synced movie nights, plus how to set up the call.
-dek: A video call is the venue, not the date. These ideas give the two of you something to do together, so the evening feels like time spent with each other rather than another catch-up call.
-excerpt: Cooking the same dinner, museum tours, games, reading aloud, a synced film and ten more ideas for a date over video.
+title: "Long distance date ideas: 20 virtual dates to do together"
+seoTitle: "20 Long Distance Date Ideas, With an Invite to Send"
+description: Long distance date ideas for any time difference. Pick one by mood and time, then send your date an invite link that shows it in their local time.
+dek: Twenty virtual dates, including five for couples who are never awake at the same time. Let the picker choose one, set a time, and send the invite.
+excerpt: Twenty virtual dates, a picker that chooses one by mood and time, and an invite link that shows the date in both time zones.
 date: 2026-11-28
-updated: 2026-12-01
+updated: 2026-12-26
 image: virtual-date-ideas.jpg
 imageAlt: A man with a glass of red wine on a video call date with a woman on his laptop screen
 photo:
@@ -26,11 +26,72 @@ faq:
     a: Each of you opens the same film on your own account, and a sync tool keeps the two players on the same second. Watchbear does this in Chrome on a computer and adds a video call next to the film, so you can see each other while you watch.
   - q: What are good virtual date ideas for long distance couples?
     a: Ideas that build something over time work well across a distance, such as a series you watch an episode of each week, a book you read in turns, a recipe list you work through, or a trip you plan together.
+  - q: What are long distance date ideas with a big time difference?
+    a: Pick dates that do not need both of you awake. Send five photos of one day, record a voice note over breakfast, or watch the same film hours apart and swap notes. For a live date, look for the hour when one of you is getting up and the other is winding down.
 ---
 
-A good date is mostly about doing something together. When you are in different cities or different countries, the video call takes care of being together. The ideas below take care of the doing.
+The best long distance dates give you both something to do, so the call is not the whole evening. Cook the same recipe, watch a film in sync, run a quiz about each other. If you can't choose, let the picker do it.
 
-They are grouped by mood, from quiet nights to competitive ones. None of them needs special equipment beyond a computer or phone with a camera. A few need both of you to have the same thing on hand, which is part of the fun.
+## Pick a date and send the invite
+
+Choose a mood and how long you have. When you like the idea, set a time and send the link. Your date sees it in their own local time, with a list of what to have ready. There is no account, and the plan is stored only in the link.
+
+<div id="date-picker" class="countdown date-picker" hidden>
+<form data-d="choose">
+<div class="row">
+<label>Time you have
+<select data-d="time">
+<option value="30">30 minutes</option>
+<option value="60" selected>1 hour</option>
+<option value="120">A whole evening</option>
+</select></label>
+<label>Mood
+<select data-d="mood">
+<option value="any">Anything</option>
+<option value="cozy">Cozy</option>
+<option value="playful">Playful</option>
+<option value="talk">Talking</option>
+<option value="make">Making something</option>
+</select></label>
+<label>Both awake at once?
+<select data-d="awake">
+<option value="yes">Yes</option>
+<option value="no">No, never</option>
+</select></label>
+</div>
+<button type="submit">Pick a date for us</button>
+<p class="error" data-d="none" role="alert" hidden>Nothing fits all three. Try another mood or more time.</p>
+</form>
+<div class="result" data-d="result" aria-live="polite" hidden>
+<p class="note" data-d="eyebrow">How about</p>
+<p class="idea" data-d="title"></p>
+<p data-d="how"></p>
+<p><strong>Have ready:</strong> <span data-d="ready"></span></p>
+<p data-d="film" hidden>Both on a computer? <a href="how-to-watch-movies-together-long-distance.html">Keep the film in sync</a> with an extension or a shared countdown.</p>
+<div class="actions"><button type="button" class="quiet" data-d="another">Another one</button></div>
+<form data-d="plan" novalidate>
+<label>Date and time on your clock
+<input type="datetime-local" data-d="at" /></label>
+<label data-d="zone-row">Where is your date? <span>Optional. Shows the time over there.</span>
+<select data-d="zone"><option value="">Choose a place</option></select></label>
+<p class="note" data-d="theirs" role="status"></p>
+<p class="error" data-d="error" role="alert"></p>
+<button type="submit">Make the invite link</button>
+</form>
+<div class="invite" data-d="invite" hidden>
+<p><strong>When:</strong> <span data-d="when"></span></p>
+<div class="share">
+<input type="text" readonly data-d="link" aria-label="Invite link" />
+<button type="button" data-d="copy">Copy link</button>
+</div>
+<p class="note" data-d="copied" role="status"></p>
+<div class="actions"><button type="button" class="quiet" data-d="calendar">Add to calendar</button><button type="button" class="quiet" data-d="again">Pick another date</button></div>
+</div>
+</div>
+</div>
+<script src="date-picker.js" defer></script>
+
+All twenty ideas are below, grouped by mood. None of them needs special equipment beyond a computer or a phone with a camera. A few need both of you to have the same thing on hand, which is part of the fun.
 
 ## Before the date: set the scene
 
@@ -111,6 +172,36 @@ Step outside at the same moment for a sunset, a sunrise or the moon, even if it 
 
 Some of the best dates are just company: both of you reading, working on a hobby or tidying up with the call open. It is the closest thing to being in the same room.
 
+## Dates when you are never awake together
+
+A big time difference rules out most video dates on a weekday. These five don't need both of you at once.
+
+### 16. Five photos of one day
+
+Agree on five subjects: morning, food, something ugly, something good, the last light. You each send all five before you go to sleep. You learn more about an ordinary Tuesday than from any call.
+
+### 17. Breakfast by voice note
+
+Record a voice note over breakfast as if the other person sat across from you. They answer over theirs, a few hours later. Let the dishes clatter.
+
+### 18. The same film, hours apart
+
+Watch the same film on the same day, each at your own time. Write down the minute and a comment whenever something gets you. Then swap the lists and see where you both laughed.
+
+### 19. One question a day
+
+Take turns asking one question a day for a week, and only ask what you really don't know. Answer before bed, in as many words as you like.
+
+### 20. A parcel opened on camera
+
+Post a small box with three things from where you live and a note for each. The other person films the opening and sends the video back.
+
+## Finding an hour that works for both
+
+Look for the edges of the day. With six hours between you, one person's late evening is the other's afternoon. With ten or more, breakfast on one side meets the evening on the other, so a coffee and a glass of wine can share a table. The picker shows the time over there before you send the invite, and says so when it falls in the middle of the night.
+
+Weekends open up the longer dates. Keep film nights and cooking for them, and use the short ideas during the week.
+
 ## Things to do long distance
 
 Most of the ideas above suit any couple on a video call. When you live apart for months, it helps to mix a few kinds of things to do long distance, so the relationship isn't only calls:
@@ -125,6 +216,6 @@ Most of the ideas above suit any couple on a video call. When you live apart for
 - **First video date?** Choose something with built-in conversation, like the quiz or the playlist swap.
 - **Tired after work?** A film, a series episode or a quiet night asks the least of you.
 - **Want something to look forward to?** Start a weekly ritual: a book, a series or a recipe list.
-- **Different time zones?** Short ideas like the shared sky or the tasting night fit into a narrow overlap.
+- **Different time zones?** Short ideas like the shared sky or the tasting night fit into a narrow overlap. With no overlap at all, start with number 16.
 
 Whatever you pick, the point is the same: something to share, not just something to say.

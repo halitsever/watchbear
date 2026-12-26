@@ -563,3 +563,48 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Date idea picker, built on the countdown box */
+.date-picker .row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.date-picker .result {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.date-picker form[hidden] + .result {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.prose .date-picker .idea {
+  color: var(--ink);
+  font-size: clamp(24px, 6vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.date-picker .invite {
+  display: grid;
+  gap: 14px;
+}
+
+.date-picker .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .date-picker .row {
+    grid-template-columns: 1fr;
+  }
+}

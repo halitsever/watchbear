@@ -138,11 +138,11 @@ Each of you makes a short playlist for the other, with a story behind every song
 
 ### 8. Play an online game
 
-Plenty of browser and phone games are built for two players, from word games to drawing and guessing games. Choose one that leaves room to talk.
+Plenty of browser and phone games are built for two players, from word games to drawing and guessing games. Choose one that leaves room to talk, or take one from our list of [long distance games](long-distance-games.html).
 
 ### 9. Run a quiz about each other
 
-Write ten questions about yourself, from easy to obscure, and see how many your date gets right. Then swap.
+Write ten questions about yourself, from easy to obscure, and see how many your date gets right. Then swap. Our [how well do you know me quiz](long-distance-games.html) does it as a link.
 
 ### 10. Play a game you both own
 

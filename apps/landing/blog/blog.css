@@ -654,3 +654,65 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Movie bingo card, built on the countdown box */
+.movie-bingo {
+  scroll-margin-top: 90px;
+}
+
+.movie-bingo form {
+  grid-template-columns: 1fr auto;
+  align-items: end;
+}
+
+.movie-bingo [data-b="play"] {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.movie-bingo .grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.countdown.movie-bingo .grid button {
+  min-height: 84px;
+  padding: 6px;
+  color: var(--ink);
+  background: var(--surface-2);
+  border-color: var(--line-strong);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.countdown.movie-bingo .grid button[aria-pressed="true"] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.countdown.movie-bingo .grid button.line {
+  outline: 2px solid var(--ink);
+  outline-offset: -4px;
+}
+
+@media (max-width: 480px) {
+  .movie-bingo form {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-bingo .grid {
+    gap: 5px;
+    margin: 0 -8px;
+  }
+
+  .countdown.movie-bingo .grid button {
+    min-height: 88px;
+    padding: 3px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+}

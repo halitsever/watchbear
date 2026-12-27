@@ -99,7 +99,7 @@ Before the film starts, everyone posts in the chat how many jump scares they exp
 
 ### Horror bingo
 
-Make bingo cards with the usual horror moments: the phone with no signal, the "let's split up" decision, the car that won't start, the fake-out scare with a cat. First person with a full row announces it in the chat. You'll find more ideas in our list of [watch party games](watch-party-games.html).
+Open a [horror bingo card](watch-party-games.html#bingo=horror) and send the link to the group. Everyone gets a different card with the usual moments: the phone with no signal, the "let's split up" decision, the car that won't start. First person with four in a row announces it in the chat. The same page has eight more watch party games.
 
 ### Matching snacks
 

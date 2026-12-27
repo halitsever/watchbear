@@ -1,10 +1,11 @@
 ---
-title: "Watch party games: 9 games to play during an online movie night"
-seoTitle: "Watch Party Games: 9 Games for an Online Movie Night · Watchbear"
-description: "Nine watch party games for online movie nights: bingo, predictions, emoji-only rounds, quote quizzes and more, with rules that fit in a chat beside the film."
+title: "Watch party games: 9 games and a movie bingo card to share"
+seoTitle: "9 Watch Party Games, With Movie Bingo Cards to Share"
+description: "Nine watch party games for an online movie night. Make a free movie bingo card, send one link and everyone gets a different card for horror, rom-com or action."
 dek: Most movie night games were made for a living room. These ones work over the internet with nothing more than a chat panel, a pause button and a bit of competitive spirit.
-excerpt: Bingo, predictions, emoji-only rounds and other games that fit in a chat beside the film.
+excerpt: A movie bingo card you share with one link, predictions, emoji-only rounds and other games that fit in a chat beside the film.
 date: 2026-10-26
+updated: 2026-12-27
 image: watch-party-games.jpg
 imageAlt: Three friends on a couch reacting excitedly to the TV, with snacks on the table
 photo:
@@ -17,6 +18,10 @@ related:
   - long-distance-movie-night-ideas
   - how-to-host-a-watch-party-online
 faq:
+  - q: How do you play movie bingo?
+    a: Everyone gets a card with things that often happen in that kind of film. Mark a square when it happens. The first person with four in a row, across, down or diagonally, calls bingo.
+  - q: How does everyone get a different bingo card?
+    a: Copy the invite link under the card and send it to the group. Each person who opens it gets the same kind of film with other squares in another order.
   - q: What games can you play during a virtual movie night?
     a: Movie bingo, predictions, emoji-only commentary, quote quizzes and critic-style ratings all work well, because they only need a chat and a pause button.
   - q: How do you make an online movie night more fun?
@@ -41,9 +46,26 @@ If someone has already seen the film, make them the referee instead of a player.
 
 ### 1. Movie bingo
 
-Before the film, everyone makes a four by four card of things they expect to happen. Genre clichés work best. For a horror film: the phone has no signal, someone says "hello?" into the dark, the car won't start. For a romantic comedy: a run through an airport, a misunderstanding that one conversation would fix, a best friend with all the good lines.
+Pick the kind of film and you get a card. Tap a square when it happens. Four in a row wins, across, down or diagonally. The first person to get there types "bingo" in the chat, and the room pauses for a quick check.
 
-When something on your card happens, type it in the chat. The first person to complete a row types "bingo," and the room pauses for a quick check.
+<div id="movie-bingo" class="countdown movie-bingo" hidden>
+<form data-b="form">
+<label>What are you watching?
+<select data-b="kind"><option value="horror">Horror</option><option value="romcom">Romantic comedy</option><option value="action">Action</option><option value="holiday">Christmas or holiday film</option><option value="finale">Series finale</option><option value="any">Anything else</option></select></label>
+<button type="submit">New card</button>
+</form>
+<div data-b="play" hidden>
+<div class="grid" data-b="grid"></div>
+<p data-b="status" role="status"></p>
+<div><button type="button" class="quiet" data-b="invite">Copy the invite link</button></div>
+<p class="note" data-b="copied" role="status"></p>
+</div>
+</div>
+<script src="movie-bingo.js" defer></script>
+
+Send the invite link to your group and everyone gets a different card. Your own marks are kept in the address of the page, so a reload doesn't lose them. There is no account, and we don't see your card.
+
+Agree on two rules first: a square counts only if you mark it within a minute, and one person settles the arguments.
 
 ### 2. Call it first
 
@@ -77,9 +99,9 @@ Whenever someone spots a plot hole, they type "hole" in the chat with a timestam
 
 Can't agree on a film? Watch three trailers back to back, then everyone votes on which film they expect to be best. The winner gets watched, and anyone who voted for it earns a point if the group rates it highly at the end.
 
-## Bingo squares to start with
+## Bingo squares for a card on paper
 
-Making cards is half the fun, but a first-time group moves faster with a list to pick from. Each person chooses 16 squares and arranges them in their own order, so no two cards match.
+Would you rather draw your own card? Each person chooses 16 squares and puts them in their own order, so no two cards match.
 
 **Horror:** the phone has no signal, a mirror scare, someone says "let's split up", the dog notices first, a car won't start, a flashlight flickers, a character goes into the basement alone, the "it's over" moment that isn't.
 
@@ -95,7 +117,7 @@ Making cards is half the fun, but a first-time group moves faster with a list to
 
 Different crowds want different levels of competition.
 
-For families with kids, emoji-only rounds and picture bingo cards work well, since small children can play without typing much. There are more ideas in our guide to [watching movies online with family](watch-movies-online-with-family.html).
+For families with kids, emoji-only rounds and bingo cards with drawings work well, since small children can play without typing much. There are more ideas in our guide to [watching movies online with family](watch-movies-online-with-family.html).
 
 For coworkers, keep it low stakes. Predictions and critic ratings are good because nobody has to be loud. Our [virtual movie night for remote teams](virtual-movie-night-for-remote-teams.html) guide covers the rest of the planning.
 

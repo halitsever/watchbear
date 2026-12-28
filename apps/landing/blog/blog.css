@@ -716,3 +716,62 @@ body {
     overflow-wrap: anywhere;
   }
 }
+
+/* Anime season planner, built on the countdown box */
+.anime-plan fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.anime-plan legend {
+  padding: 0 0 6px;
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.anime-plan .days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.anime-plan .days label,
+.anime-plan .check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.anime-plan .days label {
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-btn);
+}
+
+.anime-plan input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+
+.prose .anime-plan ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+}
+
+.prose .anime-plan li {
+  margin: 0;
+  padding: 0;
+}
+
+.anime-plan li strong {
+  display: inline-block;
+  min-width: 11.5em;
+  font-variant-numeric: tabular-nums;
+}

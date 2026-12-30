@@ -1,7 +1,5 @@
 <p align="center" class="logo-section">
-<img src="./apps/landing/bear.svg" alt="Watchbear logo" height="80" width="80"/>
-<br/>
-<img src="https://halitsever-api.vercel.app/api/repo-title?title=Watchbear">
+<img src="assets/readme-banner.webp" width="100%" alt="Watchbear: free watch party Chrome extension"/>
 
 <p align="center">
 Watchbear: The sweet way to watch together. A free watch party Chrome extension for watching YouTube and other videos together in sync, with live chat and reactions in a side panel.<br>

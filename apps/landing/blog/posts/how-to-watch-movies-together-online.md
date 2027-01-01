@@ -1,10 +1,11 @@
 ---
 title: How to watch movies together online with friends, three ways
-seoTitle: "How to Watch Movies Together Online: 3 Ways That Work"
-description: How to watch movies together online with friends in other cities. A countdown, screen sharing and a sync extension compared, with a setup for a video call.
+seoTitle: "App to Watch Movies Together: Which Fits Your Group?"
+description: "Find the app to watch movies together that fits your group: iPhone, Android or computer, Netflix, YouTube or your own file. Rave, Teleparty, Hearo and more."
 dek: A countdown in the group chat, a shared screen on a call, or a small extension that keeps every player on the same second. What each one is like for a full film, and how to set up the one that holds up.
 excerpt: A countdown, screen sharing and a sync extension compared for a full film, plus a step-by-step setup with a video call.
 date: 2026-11-28
+updated: 2027-01-01
 image: how-to-watch-movies-together-online.jpg
 imageAlt: Two friends on a teal sofa seen from above, a laptop playing a film between them and a bowl of popcorn
 photo:
@@ -22,14 +23,58 @@ faq:
   - q: How do I watch a movie together online with a video call?
     a: Use a sync extension that has the call built in. In Watchbear, open the film, start a party, send the invite link, and turn on your camera or microphone from the side panel. The video tiles sit beside the film instead of on top of it. Cameras start off each time someone joins.
   - q: Can we watch a movie together online on our phones?
-    a: Not with Watchbear. It is a Chrome extension and runs on a laptop or desktop computer only. Teleparty has iOS and Android apps for a few services, according to its support page.
+    a: Yes. Hearo is free to download for iPhone and Android. Teleparty has apps for both, but on an iPhone or iPad each person needs Premium. Rave works on Android. Watchbear, which we make, runs on computers only.
+  - q: Which app can we use on FaceTime?
+    a: Apple's SharePlay, which is built in. Start the film in a streaming app that supports it during the call, and it plays at the same time for everyone. Each person needs access to the film.
+  - q: Why can't I find Rave on my iPhone?
+    a: Apple removed Rave from the App Store, so you can't install it again. Rave still has apps for Android and computers and is taking legal action against Apple.
   - q: Do we both need a Netflix account to watch a movie together?
     a: Yes. A watch party extension shares the playback position, never the video. Each person streams the film from an account that can open it.
   - q: How many people can watch a movie together in one room?
     a: A Watchbear room holds up to 50 people, and up to 8 of them can be on camera and microphone at the same time.
 ---
 
-Watching movies with friends online sounds like it should be one button. In practice there are three ways people do it, and they feel very different once the film is more than ten minutes in. Here is what each one is like, and how to set up the one that holds up for a whole evening.
+Which app to use depends on two things: what you want to watch, and whether someone joins from an iPhone. Choose both and get your app.
+
+<div id="watch-app" class="countdown teleparty-fix" hidden>
+<form>
+<label>What do you want to watch?
+<select data-t="what">
+<option value="service">Netflix or another service</option>
+<option value="youtube">YouTube</option>
+<option value="own">A video file of my own</option>
+</select></label>
+<label>What do you all watch on?
+<select data-t="device">
+<option value="iphone">Phones, one is an iPhone</option>
+<option value="android">Phones, all Android</option>
+<option value="apple">All iPhone, iPad or Mac</option>
+<option value="computer">All computers</option>
+</select></label>
+</form>
+<div aria-live="polite">
+<p class="cost" data-t="result"></p>
+<p data-t="why"></p>
+<ol data-t="steps"></ol>
+</div>
+</div>
+<script src="watch-app.js" defer></script>
+<noscript><p>The chooser needs JavaScript. The table below has the same apps.</p></noscript>
+
+## Apps to watch movies together, compared
+
+| App | Runs on | Cost |
+| --- | --- | --- |
+| [Hearo](https://hearo.live/) | iPhone, iPad, Android | Free, ads |
+| [Teleparty](https://www.teleparty.com/support) | Computer, Android, iPhone | Free, Premium for iPhone |
+| [Rave](https://rave.io/) | Android, computer | Free, ads |
+| [SharePlay](https://support.apple.com/guide/iphone/shareplay-watch-listen-play-iphb657eb791/ios) | iPhone, iPad, Mac | Free |
+| [Watch2Gether](https://w2g.tv/en/) | Any browser | Free, ads |
+| Watchbear | Chrome on a computer | Free |
+
+We make Watchbear. What we say about the others comes from their own pages and app stores, read on 1 January 2027. We haven't tested Hearo or Rave.
+
+**Rave and the iPhone.** Many lists still name Rave as the app for iPhones. Apple [removed it from the App Store](https://saverave.com/), so you can't install or update it there. Friends who still have it on an iPhone may miss messages and invitations. If anyone in your group has an iPhone, start with another app.
 
 ## The three ways to watch a movie together online
 
@@ -64,9 +109,9 @@ Nobody's screen is shared, so everyone gets the full picture their own connectio
 
 For anything longer than a clip, the extension wins. The one case where screen sharing is the better pick is a video only you have, like a home video or a file on your laptop, because nobody else can open it themselves.
 
-## What everyone needs
+## What everyone needs for Watchbear
 
-- **A computer with Chrome.** Watchbear is a Chrome extension, so phones and tablets can't join.
+- **A computer with Chrome.** Watchbear is a Chrome extension, so phones and tablets can't join. For phones, use one of the apps above.
 - **A Google account.** Everyone signs in with Google. There is no separate account or password.
 - **Their own access to the film.** If it's on Netflix, everyone needs a Netflix account that can play it. If it's a free video on YouTube or Vimeo, nobody needs to pay for anything.
 - **The same title in their country.** Streaming catalogs differ by country, so a film one friend can see may be missing for another. Ask everyone to search for it before the night.

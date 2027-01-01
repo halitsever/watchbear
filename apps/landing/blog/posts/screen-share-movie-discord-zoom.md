@@ -1,11 +1,11 @@
 ---
 title: How to stream Netflix on Discord, and why the screen goes black
-seoTitle: "Can You Stream Netflix on Discord? 4 Steps and the Black Screen"
-description: "Yes, Discord Go Live shares Netflix in four clicks, but friends often see a black screen. Why that happens, and how to watch together in full quality."
+seoTitle: "How to Stream Netflix on Discord: Black Screen and Sound"
+description: "Screen sharing Netflix on Discord takes four clicks, but friends often see a black screen or hear no sound. Pick your setup to see what works."
 dek: The steps for sharing a film in a Discord call, why Netflix so often arrives as a black rectangle, and what to do instead.
 excerpt: The Discord steps, why Netflix shows up as a black screen, and what works better for a whole film.
 date: 2026-10-26
-updated: 2026-12-08
+updated: 2027-01-01
 image: screen-share-movie-discord-zoom.jpg
 imageAlt: A laptop on a desk showing a video call with a shared screen and participant tiles
 photo:
@@ -24,11 +24,41 @@ faq:
     a: Netflix and many other streaming services protect their video with DRM. In many browsers and setups that protection stops the picture from being captured, so viewers see a black screen while the sound may still come through. A watch party extension avoids this because nothing is captured. Each person plays the film on their own account.
   - q: How can I watch a movie with friends on Discord without screen sharing?
     a: Keep the Discord call for voice if you like, and use a watch party extension to sync the video itself. Everyone opens the film in their own browser, and a pause or skip from anyone applies to the whole room.
+  - q: Why is there no sound when I stream Netflix on Discord?
+    a: Discord captures sound only from its Windows, macOS and mobile apps and from Chrome. On Linux or in another browser, friends get the picture without the sound. Also check that the sound option is on when you share, and that your friends have turned up the stream's volume.
   - q: Is Zoom good for watching movies together?
     a: Zoom is built for meetings, so a shared film gets compressed hard and fast scenes look choppy. Zoom does have an option to optimize a screen share for video, which helps somewhat. For a full film, giving everyone their own synced player looks far better.
 ---
 
-Can you stream Netflix on Discord? Yes. Discord's Go Live shares a browser window with Netflix in it, and it takes four clicks. Whether your friends actually see the film is another matter: with Netflix they often get a black screen with the sound still playing. Here are the steps, then the reason for the black rectangle and what works better for a whole film.
+You can share a Netflix window on Discord in four clicks, but your friends often see a black screen with the sound still playing. That is Netflix's copy protection at work. Choose what you have, and get the way that works for your group.
+
+<div id="discord-share" class="countdown teleparty-fix" hidden>
+<form>
+<label>What do you want to watch?
+<select data-t="what">
+<option value="netflix">Netflix, Disney+ or another paid service</option>
+<option value="youtube">YouTube</option>
+<option value="own">A video file of your own</option>
+</select></label>
+<label>What do you all watch on?
+<select data-t="device">
+<option value="computer">Computers</option>
+<option value="phone">Someone is on a phone or tablet</option>
+</select></label>
+<label>Does everyone have an account for the service?
+<select data-t="accounts">
+<option value="yes">Yes</option>
+<option value="no">No, only one of us</option>
+</select></label>
+</form>
+<div aria-live="polite">
+<p class="cost" data-t="result"></p>
+<p data-t="why"></p>
+<ol data-t="steps"></ol>
+</div>
+</div>
+<script src="discord-share.js" defer></script>
+<noscript><p>The chooser needs JavaScript. The ways are explained below.</p></noscript>
 
 ## How to stream Netflix on Discord
 
@@ -45,7 +75,19 @@ That is the whole setup. With a YouTube video or a game it works as described. W
 
 Netflix and many other streaming services protect their video with DRM, a form of copy protection. In many browsers and setups, that protection stops screen capture tools from grabbing the picture. The people on your call see a black screen, sometimes with the sound still playing.
 
-This is the streaming service working as intended, and getting around it can break its terms of use. The simpler route is to skip the capture step entirely: if everyone has their own account, everyone can play the film directly.
+This is the streaming service working as intended. Many guides tell you to turn off hardware acceleration to get the picture back. We don't: that trick is meant to get past the protection, and Netflix's [terms of use](https://help.netflix.com/legal/termsofuse) forbid you to "circumvent" it. The simpler route is to skip the capture step. If everyone has their own account, everyone can play the film directly.
+
+## No sound when you share Netflix on Discord
+
+Discord's [Go Live page](https://support.discord.com/hc/en-us/articles/360040816151-Go-Live-and-Screen-Share) lists where it can capture sound: the Windows and macOS apps, the mobile apps, and Chrome. Check these in order:
+
+1. Use the Discord app on Windows or a Mac, or Discord in Chrome. On Linux or in another browser your friends get a silent picture.
+2. Share the browser window or tab that plays the film, and leave the sound option on when Discord offers it.
+3. Ask your friends to click your stream and raise its volume. It has its own slider, apart from your voice.
+
+## Sharing Netflix from a phone
+
+Discord can share a phone's screen, but a Netflix picture often arrives black there too. Your friends also see every notification that pops up. If one of you has only a phone, let everyone open the title on their own device, stay in the voice call and press play on a count of three.
 
 ## Why the picture looks bad even when it works
 

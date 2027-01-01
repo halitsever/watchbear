@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Netflix Party gratis con videollamada: cómo hacerla en Chrome</title>
+    <title>Netflix Party: cómo funciona en PC, celular y tablet</title>
     <meta
       name="description"
-      content="Netflix Party ahora se llama Teleparty. Con Watchbear haces una Netflix party gratis en Chrome, con videollamada, en 4 pasos. Y qué pasa con el celular."
+      content="Netflix Party ahora se llama Teleparty. Marca qué usa tu grupo y mira qué instalar en PC, Android o iPhone, qué es gratis y cómo empezar en 4 pasos."
     />
     <link rel="canonical" href="https://watchbear.net/es/netflix-party" />
     <link rel="alternate" hreflang="en" href="https://watchbear.net/netflix-party" />
@@ -26,7 +26,7 @@
 
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Watchbear" />
-    <meta property="og:title" content="Netflix Party gratis con videollamada: cómo hacerla en Chrome" />
+    <meta property="og:title" content="Netflix Party: cómo funciona en PC, celular y tablet" />
     <meta property="og:description" content="Netflix Party ahora es Teleparty. Así se hace una Netflix party gratis en Chrome, con videollamada, en cuatro pasos." />
     <meta property="og:url" content="https://watchbear.net/es/netflix-party" />
     <meta property="og:locale" content="es_LA" />
@@ -46,7 +46,7 @@
     <meta property="og:image:alt" content="Watchbear, ver videos juntos y en sincronía" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Netflix Party gratis con videollamada: cómo hacerla en Chrome" />
+    <meta name="twitter:title" content="Netflix Party: cómo funciona en PC, celular y tablet" />
     <meta name="twitter:description" content="Netflix Party ahora es Teleparty. Así se hace una Netflix party gratis en Chrome, con videollamada, en cuatro pasos." />
     <meta name="twitter:image" content="https://watchbear.net/og.png" />
     <meta name="twitter:image:alt" content="Watchbear, ver videos juntos y en sincronía" />
@@ -61,6 +61,7 @@
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="../landing.css" />
     <script src="../nav.js" defer></script>
+    <script src="../party-check.js" defer></script>
 
     <script type="application/ld+json">
       {
@@ -70,8 +71,8 @@
             "@type": "WebPage",
             "@id": "https://watchbear.net/es/netflix-party#webpage",
             "url": "https://watchbear.net/es/netflix-party",
-            "name": "Netflix Party gratis con videollamada: cómo hacerla en Chrome",
-            "description": "Netflix Party ahora se llama Teleparty. Con Watchbear haces una Netflix party gratis en Chrome, con videollamada, en 4 pasos. Y qué pasa con el celular.",
+            "name": "Netflix Party: cómo funciona en PC, celular y tablet",
+            "description": "Netflix Party ahora se llama Teleparty. Marca qué usa tu grupo y mira qué instalar en PC, Android o iPhone, qué es gratis y cómo empezar en 4 pasos.",
             "inLanguage": "es",
             "isPartOf": { "@id": "https://watchbear.net/#website" },
             "about": { "@id": "https://watchbear.net/#app" },
@@ -100,7 +101,7 @@
               {
                 "@type": "Question",
                 "name": "¿Se puede hacer una Netflix party en el celular?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Con Watchbear no: solo funciona en Chrome en una computadora, no en celulares ni tablets. Según su página de soporte, Teleparty tiene apps para iOS y Android que funcionan con Netflix, Disney+, Hulu y HBO Max." }
+                "acceptedAnswer": { "@type": "Answer", "text": "Con Watchbear no: solo funciona en Chrome en una computadora, no en celulares ni tablets. Según su página de soporte, Teleparty tiene apps para iOS y Android que funcionan con Netflix, Disney+, Hulu y HBO Max. En Android basta el plan gratis. En iPhone y iPad hace falta Teleparty Premium, incluso para unirse." }
               },
               {
                 "@type": "Question",
@@ -150,6 +151,35 @@
             regresa unos segundos, todos regresan a la misma escena. El nombre viene de una extensión llamada Netflix Party. Esa extensión hoy se llama Teleparty, y "Netflix party" se
             quedó como el nombre de esta forma de ver Netflix juntos.
           </p>
+        </div>
+      </section>
+
+      <section class="block" id="dispositivos" aria-labelledby="dispositivos-title">
+        <div class="wrap">
+          <h2 id="dispositivos-title">¿Qué usa cada quien? Mira si se puede</h2>
+          <p>Marca los dispositivos del grupo y mira qué extensión o app hace falta.</p>
+          <div id="party-check" class="party-check" hidden>
+            <fieldset>
+              <legend>¿Con qué van a ver?</legend>
+              <label><input type="checkbox" name="chrome" checked /> Computadora con Chrome</label>
+              <label><input type="checkbox" name="other" /> Computadora con Edge, Safari u Opera</label>
+              <label><input type="checkbox" name="firefox" /> Computadora con Firefox</label>
+              <label><input type="checkbox" name="android" checked /> Celular o tablet Android</label>
+              <label><input type="checkbox" name="ios" /> iPhone o iPad</label>
+              <label><input type="checkbox" name="tv" /> Tele</label>
+            </fieldset>
+            <fieldset>
+              <legend>Y además</legend>
+              <label><input type="checkbox" name="accounts" checked /> Cada persona tiene su cuenta de Netflix</label>
+              <label><input type="checkbox" name="camera" /> Queremos hablar con cámara o micrófono</label>
+            </fieldset>
+            <div aria-live="polite">
+              <p class="result" data-t="result"></p>
+              <ul data-t="steps"></ul>
+            </div>
+          </div>
+          <noscript><p>Esta casilla funciona con JavaScript. En corto: si todos usan Chrome en una computadora, Watchbear; si hay celulares o tablets, Teleparty.</p></noscript>
+          <p class="source">Datos de Teleparty tomados de <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">teleparty.com/support</a> el 2 de enero de 2027.</p>
         </div>
       </section>
 
@@ -226,13 +256,28 @@
         </div>
       </section>
 
+      <section class="block" id="teleparty" aria-labelledby="teleparty-title">
+        <div class="wrap">
+          <h2 id="teleparty-title">Cómo instalar y usar Netflix Party (hoy Teleparty)</h2>
+          <p>Si buscas la extensión original, hoy se llama Teleparty. En su sitio explican estos pasos:</p>
+          <ol>
+            <li>En teleparty.com haz clic en <strong>Install Teleparty</strong> y añádela desde Chrome Web Store.</li>
+            <li>Busca el botón rojo <strong>Tp</strong> junto a la barra de direcciones. Si no aparece, abre el icono del rompecabezas y fíjalo.</li>
+            <li>Abre el episodio o la película en Netflix y dale play.</li>
+            <li>Haz clic en <strong>Tp</strong>, luego en <strong>Start Party</strong>, y manda el enlace. Quien lo abre entra a la fiesta.</li>
+          </ol>
+          <p>El plan gratis de Teleparty trae chat de texto. Para encender tu cámara o tu micrófono hace falta Premium. Con <a href="#pasos">los pasos de Watchbear</a> la videollamada es gratis.</p>
+          <p class="source">Pasos tomados de la página principal de <a href="https://www.teleparty.com/" target="_blank" rel="noopener">teleparty.com</a> el 2 de enero de 2027.</p>
+        </div>
+      </section>
+
       <section class="block" aria-labelledby="movil-title">
         <div class="wrap">
           <h2 id="movil-title">¿Netflix party en el celular?</h2>
           <p>Con Watchbear no se puede. Por ahora Watchbear solo funciona en Chrome en una computadora; no funciona en celulares ni tablets. Todos en la sala necesitan una computadora.</p>
           <p>
             Si alguien tiene que unirse desde el celular sí o sí: según la <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">página de soporte de Teleparty</a>,
-            Teleparty tiene apps para iOS y Android que funcionan con Netflix, Disney+, Hulu y HBO Max. La misma página aclara que las apps tienen menos servicios que la extensión.
+            Teleparty tiene apps para iOS y Android que funcionan con Netflix, Disney+, Hulu y HBO Max. En Android basta el plan gratis. En iPhone y iPad hace falta Teleparty Premium, incluso para unirse. La misma página aclara que las apps tienen menos servicios que la extensión.
           </p>
         </div>
       </section>
@@ -279,12 +324,12 @@
                 <tr>
                   <th scope="row">Celular</th>
                   <td>No, necesita una computadora</td>
-                  <td>Apps para iOS y Android</td>
+                  <td>App para Android; en iPhone y iPad hace falta Premium</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p class="source">Datos de Teleparty tomados de <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">teleparty.com/support</a> el 28 de noviembre de 2026.</p>
+          <p class="source">Datos de Teleparty tomados de <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">teleparty.com/support</a> el 2 de enero de 2027.</p>
         </div>
       </section>
 
@@ -309,7 +354,7 @@
           </div>
           <div class="qa">
             <h3>¿Se puede hacer una Netflix party en el celular?</h3>
-            <p>Con Watchbear no: solo funciona en Chrome en una computadora, no en celulares ni tablets. Según su página de soporte, Teleparty tiene apps para iOS y Android que funcionan con Netflix, Disney+, Hulu y HBO Max.</p>
+            <p>Con Watchbear no: solo funciona en Chrome en una computadora, no en celulares ni tablets. Según su página de soporte, Teleparty tiene apps para iOS y Android que funcionan con Netflix, Disney+, Hulu y HBO Max. En Android basta el plan gratis. En iPhone y iPad hace falta Teleparty Premium, incluso para unirse.</p>
           </div>
           <div class="qa">
             <h3>¿Netflix Party es gratis?</h3>

@@ -315,3 +315,73 @@ tbody td {
     padding: 0 16px;
   }
 }
+
+/* Device check on the tr and es Netflix party pages */
+.party-check {
+  margin: 24px 0;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-card);
+}
+
+.party-check[hidden] {
+  display: none;
+}
+
+.party-check fieldset {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 20px;
+  margin: 0 0 14px;
+  padding: 0 0 14px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.party-check legend {
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.party-check label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.party-check input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.party-check input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.party-check .result {
+  margin: 16px 0 10px;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+@media (max-width: 640px) {
+  .party-check {
+    padding: 18px 16px;
+  }
+
+  .party-check fieldset {
+    grid-template-columns: 1fr;
+  }
+}

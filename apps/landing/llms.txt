@@ -12,9 +12,9 @@ Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/w
 - [Watch party extension](https://watchbear.net/watch-party-extension): what the Chrome extension does, supported sites and a privacy summary
 - [Watch2Gether alternative](https://watchbear.net/watch2gether-alternative): Watchbear vs Watch2Gether, a sync extension compared with a shared player, including where Watch2Gether is stronger
 - [Watchbear (Türkçe)](https://watchbear.net/tr/): Turkish home page
-- [Netflix party nasıl yapılır](https://watchbear.net/tr/netflix-party-nasil-yapilir): Turkish step-by-step Netflix party guide, including the phone question
+- [Netflix party nasıl yapılır](https://watchbear.net/tr/netflix-party-nasil-yapilir): Turkish step-by-step Netflix party guide with a check for which devices in a group can join
 - [Watchbear (Español)](https://watchbear.net/es/): Spanish home page
-- [Netflix party: cómo usarlo y cómo hacer uno](https://watchbear.net/es/netflix-party): Spanish Netflix party guide with a Teleparty comparison and the phone question
+- [Netflix party: cómo usarlo y cómo hacer uno](https://watchbear.net/es/netflix-party): Spanish Netflix party guide with a device check, Teleparty steps and a comparison
 - [Watchbear (Português)](https://watchbear.net/pt-br/): Brazilian Portuguese home page
 - [Netflix party: como funciona e como usar](https://watchbear.net/pt-br/netflix-party): Brazilian Portuguese Netflix party guide with a Teleparty comparison and the phone question
 - [Watchbear (Bahasa Indonesia)](https://watchbear.net/id/): Indonesian home page, an app for nonton bareng online in Chrome

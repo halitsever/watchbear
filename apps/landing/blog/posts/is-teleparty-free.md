@@ -1,11 +1,11 @@
 ---
-title: Is Teleparty free? What the free plan and Premium include
-seoTitle: "Is Teleparty Free? Free vs Premium ($6.59 a Month) Compared"
-description: Is Teleparty free? What the free plan covers, what a Teleparty Premium subscription adds and costs, who needs to pay in a party, and how to cancel it.
-dek: Teleparty has a free plan, and for a lot of groups it is enough. Premium adds services, voice and video chat and some extras. Here is exactly what each plan includes, taken from Teleparty's own support page.
-excerpt: What the free plan covers, what Premium adds and costs, who in a party needs it, and how to cancel.
+title: Is Teleparty free? See who in your group has to pay
+seoTitle: "Is Teleparty Free? Who Needs Premium and What It Costs"
+description: Teleparty is free on a computer for Netflix, Disney+, Hulu and more. Enter your group to see who needs Teleparty Premium and what it costs a month or a year.
+dek: Free on a computer for the big streaming services, paid on an iPhone, for some services and for your own camera. Count your group below and see the bill.
+excerpt: A calculator for how many people in your group need Premium, the free and paid features side by side, and how to cancel or get a refund.
 date: 2026-11-28
-updated: 2026-12-08
+updated: 2027-01-01
 image: is-teleparty-free.jpg
 imageAlt: A laptop on a wooden desk showing the red Netflix logo on a black screen
 photo:
@@ -19,108 +19,105 @@ related:
   - how-to-watch-netflix-together-online
 faq:
   - q: Is Teleparty free?
-    a: Yes, there is a free plan. According to Teleparty's support page, it lets you start parties on the free supported services, Netflix, Disney+, Hulu, Amazon, YouTube and HBO Max, with video sync and text chat. Teleparty Premium is the paid plan.
+    a: Yes, on a computer. The browser extension is free for Netflix, Disney+, Hulu, Prime Video, YouTube and HBO Max, with synced video and text chat. The Android app has a free plan too. On iPhone and iPad you need Teleparty Premium.
   - q: How much is Teleparty Premium?
-    a: $6.59 a month on the monthly plan, or $3.99 a month billed yearly ($47.88). Only the annual plan comes with a 7-day free trial.
-  - q: Does everyone in a party need Teleparty Premium?
-    a: No. Teleparty says you don't need Premium to join a Premium watch party. The host needs it to start a party on a Premium service, and each person needs it to turn on their own camera and microphone.
+    a: $6.59 a month on the monthly plan, or $3.99 a month billed yearly ($47.88). Only the annual plan comes with a 7-day free trial. Prices differ by region.
+  - q: Does only one person need Teleparty Premium?
+    a: Often yes. One Premium host can start a party on Crunchyroll, Paramount+ or another paid service, and friends join from the browser extension for free. Everyone who joins on an iPhone or iPad, or wants to turn on a camera or microphone, needs Premium as well.
+  - q: Is Teleparty free on iPhone?
+    a: No. Teleparty says you need Premium to host and to join on iPhone and iPad. Joining from a computer with the browser extension is free.
   - q: Can free Teleparty users video chat?
-    a: Free users can see and hear people who are on camera, but only Premium users can turn on their own camera and microphone.
+    a: They can see and hear people who are on camera, but only Premium users can turn on their own camera and microphone.
+  - q: What is Teleparty Duo?
+    a: A plan with Premium for two separate Teleparty accounts. The buyer invites the second person from the Duo plan settings. The price is on Teleparty's Premium page.
   - q: How do I cancel Teleparty Premium?
-    a: Click the TP button, sign in, open the gear icon to manage your subscription, go to the Billing tab and choose Cancel Subscription. Premium keeps working until the end of the billing cycle, and Teleparty does not refund unused time.
+    a: On the website plan, click the TP button, sign in, click the gear icon, then Manage Subscription, Billing and Cancel Subscription. If you paid through Apple or Google Play, cancel in that store. Removing the extension does not cancel it.
 ---
 
-Short answer: yes, Teleparty is free to use, with limits. The free plan syncs video and has text chat on the main streaming services. Teleparty Premium is a paid subscription that adds more services, voice and video chat, and a few extras.
+Yes, Teleparty is free if you watch on a computer. Premium comes in at four points: an iPhone or iPad, a few streaming services, your own camera or microphone, and extras such as badges. Count your group to see who has to pay.
 
-Everything about Teleparty below comes from Teleparty's [support page](https://www.teleparty.com/support), checked November 28, 2026. Prices and plans can change, so check that page before you pay.
+<div id="teleparty-cost" class="countdown teleparty-fix" hidden>
+<form>
+<label>What do you watch on?
+<select data-t="service">
+<option value="free">Netflix, Disney+, Hulu, Prime Video, YouTube or HBO Max</option>
+<option value="premium">Crunchyroll, Paramount+, ESPN+, Peacock or Apple TV</option>
+</select></label>
+<label>People in the party, you included
+<input data-t="people" type="number" inputmode="numeric" min="2" max="1000" value="4"></label>
+<label>How many of them join on an iPhone or iPad?
+<input data-t="ios" type="number" inputmode="numeric" min="0" max="1000" value="0"></label>
+<label>How many on a computer or Android want their own camera or microphone on?
+<input data-t="camera" type="number" inputmode="numeric" min="0" max="1000" value="0"></label>
+</form>
+<div aria-live="polite">
+<p class="cost" data-t="result"></p>
+<p data-t="why"></p>
+</div>
+<p class="note">US prices from Teleparty's website. Teleparty also sells a Duo plan for two people.</p>
+</div>
+<script src="teleparty-cost.js" defer></script>
+<noscript><p>The calculator needs JavaScript. The rules are in the list below.</p></noscript>
 
-> Watchbear is a different watch party extension and isn't affiliated with Teleparty. We compare the two at the end.
+> Everything about Teleparty comes from its own [support page](https://www.teleparty.com/support), read on January 1, 2027. Watchbear is a different watch party extension and isn't affiliated with Teleparty.
 
-## What the free plan includes
+## Teleparty free vs Premium
 
-Teleparty's support page describes the free version as "basic video synchronization and text chat," and you can start parties on the free supported services:
+| | Free | Premium |
+| --- | --- | --- |
+| Price | $0 | $6.59 a month, or $47.88 a year |
+| Netflix, Disney+, Hulu, Prime Video, YouTube, HBO Max | Yes | Yes |
+| Start a party on Crunchyroll, Paramount+, ESPN+, Peacock, Apple TV | No | Yes |
+| Text chat | Yes | Yes |
+| Your own camera and microphone | No | Yes |
+| iPhone and iPad | No | Yes |
+| Android app | Yes | Yes, with more services |
 
-- Netflix
-- Disney+
-- Hulu
-- Amazon
-- YouTube
-- HBO Max
+The extension runs on Chrome, Microsoft Edge, Safari and Opera, and up to 1,000 people can join one party. Everyone also needs access to the streaming service itself. Teleparty only keeps the players in sync.
 
-The browser extension runs on Chrome, Microsoft Edge, Safari and Opera. Firefox is not supported. There are also iOS and Android apps, which support fewer services than the browser extension.
+## Does only one person need Teleparty Premium?
 
-The party size limit is the same for everyone: Teleparty says up to 1,000 people can join one party.
+It depends on how your friends join.
 
-## Teleparty Premium features
+- **Everyone on a computer, no cameras:** on the free services nobody pays. On Crunchyroll, Paramount+ or another paid service, only the person who starts the party does.
+- **Someone on an iPhone or iPad:** that person needs Premium, to host and to join. A friend who pays doesn't cover them.
+- **Cameras and microphones:** each person who wants to be seen or heard needs Premium. The others can still watch and listen.
+- **Android and a paid service:** Teleparty says you need an active Premium plan to use Crunchyroll or Paramount+ in its Android app. On a computer, the same friend joins free.
 
-### More streaming services
-
-Premium lets you host parties on Crunchyroll, Paramount+ and ESPN+, in addition to the free services. In Teleparty's words, Premium allows "unlimited watch parties on ALL of our supported streaming services." If anime is the main reason you are looking, our guide to [watching anime together](watch-anime-together.html) covers subs, dubs and skipping openings in a group.
-
-### Voice and video chat
-
-This is the one most people notice. Only Premium users can turn on their camera and microphone. Everyone in the party can see and hear the Premium users, whatever their own plan.
-
-So in a group of four where one person pays, that person can talk and be seen, and the other three can only type. For everyone to talk, everyone needs Premium.
-
-### Extras
-
-Premium members also get premium badges and can customize their chat. Teleparty adds that Premium subscribers directly support its development.
-
-## How much Teleparty Premium costs
+## What a Teleparty Premium subscription costs
 
 | Plan | Price | Free trial |
 | --- | --- | --- |
 | Monthly | $6.59 a month | No |
-| Annual | $3.99 a month, billed as $47.88 a year | 7 days |
+| Annual | $47.88 once a year ($3.99 a month) | 7 days |
 
-You need a Google account to sign in and upgrade. The upgrade is in the extension: install it, sign in with Google, click Upgrade and enter your payment details.
+The annual plan costs less from the eighth month on: seven monthly payments are $46.13, eight are $52.72. For one film night, take a month and cancel.
 
-## Who in a party needs to pay
+There is also **Teleparty Duo**, which covers two separate accounts. You buy it, then invite the second person from the Duo plan settings. They have to accept the email before Premium works for them. To upgrade, click the TP button, sign in with Google and click **Upgrade**.
 
-This is where people get confused, so here it is plainly, from Teleparty's support page:
+## How to cancel, and how to get a refund
 
-- **To start a party on Netflix, Disney+, Hulu, Amazon, YouTube or HBO Max:** nobody needs Premium.
-- **To start a party on Crunchyroll, Paramount+ or ESPN+:** the host needs Premium. Friends can join with the free version.
-- **To talk or be on camera:** each person who wants to turn on their own camera or microphone needs Premium.
+Cancel where you paid:
 
-Everyone still needs their own account on the streaming service itself. Teleparty doesn't share anyone's subscription; it only keeps the players in sync.
+- **Website or extension:** click the TP button, sign in, then the gear icon, **Manage Subscription**, **Billing** and **Cancel Subscription**.
+- **Apple:** Settings, your name, Subscriptions, Teleparty.
+- **Google Play:** your profile icon, Payments & subscriptions, Subscriptions, Teleparty.
 
-## How to cancel Teleparty Premium
-
-You can cancel at any time:
-
-1. Click the TP button and sign in.
-2. Open the gear icon and choose to manage your subscription.
-3. Go to the Billing tab and select **Cancel Subscription**, then confirm.
-
-Premium stays active until the end of your current billing cycle. Teleparty says it does not refund unused time, so cancelling right after a renewal still leaves you paying for that period.
+Premium stays on until the end of the period you paid for, and unused time isn't refunded. **Uninstalling the extension does not cancel anything.** A refund is a separate request: Apple and Google handle their own payments, and for the website you write to Teleparty.
 
 ## Is Teleparty Premium worth it?
 
-It depends on what your group watches and how it talks.
-
-- **If you watch on the free services and talk in a separate call,** the free plan covers you.
-- **If you watch anime on Crunchyroll or sport on ESPN+,** Premium is the only way to host there with Teleparty.
-- **If everyone joins from phones,** Teleparty's apps are the reason to pick it, and Premium decides whether you can talk in them.
-- **If you mostly want to see each other while you watch,** count how many people would need Premium. Calls are per person, not per party.
+- **You watch on the free services and talk in a separate call:** no, the free plan covers you.
+- **One of you loves anime:** one host with Premium opens Crunchyroll for a whole group on computers. Our guide to [watching anime together](watch-anime-together.html) covers subs, dubs and openings.
+- **Everyone has an iPhone:** every one of you pays, so compare that bill with other apps first.
+- **You mostly want to see each other:** calls are paid per person, and that adds up quickly.
 
 ## A free option with video chat
 
-If the main reason you're looking at Premium is voice and video chat, [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a Chrome extension where calls are free for everyone in the room.
+[Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) is our Chrome extension for watch parties. Voice and video are free for everyone in the room, up to 8 people on camera and 50 in total.
 
-| | Teleparty free | Teleparty Premium | Watchbear |
-| --- | --- | --- | --- |
-| Price | Free | $6.59 a month, or $47.88 a year | Free |
-| Sync and text chat | Yes | Yes | Yes |
-| Your own camera and microphone | No | Yes | Yes, up to 8 people at once |
-| Sites | Netflix, Disney+, Hulu, Amazon, YouTube, HBO Max | Adds Crunchyroll, Paramount+, ESPN+ | Netflix with dedicated handling, plus YouTube, Vimeo and most standard players |
-| Party size | Up to 1,000 | Up to 1,000 | Up to 50 |
-| Browsers | Chrome, Edge, Safari, Opera | Chrome, Edge, Safari, Opera | Chrome |
-| Phones | iOS and Android apps | iOS and Android apps | No |
+It is the narrower tool. It runs in Chrome on a computer only, and Netflix is the one subscription service with dedicated handling, so test another one with a friend first. For phones, other browsers and very large parties, Teleparty is the better pick. The [Watchbear and Teleparty comparison](../teleparty-alternative.html) goes through every difference.
 
-Watchbear is the narrower tool: Chrome on a computer only, smaller rooms, and no dedicated handling for subscription services other than Netflix, so test one with a friend first. Teleparty is the better pick for phones, other browsers and very large parties. Our [Watchbear vs Teleparty comparison](../teleparty-alternative.html) goes through every difference.
-
-If your Teleparty isn't starting at all, see [Teleparty not working](teleparty-not-working.html) for the fixes Teleparty recommends.
+Party won't start at all? The [Teleparty fix finder](teleparty-not-working.html) lists the steps for your device and service.
 
 *Teleparty is a trademark of its owner. Watchbear is not affiliated with or endorsed by Teleparty.*

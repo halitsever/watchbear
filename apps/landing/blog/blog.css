@@ -792,3 +792,15 @@ body {
 .prose .teleparty-fix .note {
   margin-bottom: 10px;
 }
+
+.prose .teleparty-fix .cost {
+  margin: 20px 0 6px;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.prose .teleparty-fix .cost + p {
+  margin-bottom: 14px;
+}

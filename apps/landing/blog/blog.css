@@ -804,3 +804,20 @@ body {
 .prose .teleparty-fix .cost + p {
   margin-bottom: 14px;
 }
+
+/* Watch Together planner in the Discord post */
+.watch-time .row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.prose .watch-time ol {
+  padding: 0;
+  list-style: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.prose .watch-time ol:empty {
+  display: none;
+}

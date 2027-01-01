@@ -775,3 +775,20 @@ body {
   min-width: 11.5em;
   font-variant-numeric: tabular-nums;
 }
+
+/* Fix finder in the Teleparty post */
+.prose .teleparty-fix ol {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+  padding-left: 1.4em;
+  font-size: 16px;
+}
+
+.prose .teleparty-fix li {
+  margin: 0;
+}
+
+.prose .teleparty-fix .note {
+  margin-bottom: 10px;
+}

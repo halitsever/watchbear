@@ -1,11 +1,11 @@
 ---
-title: Teleparty not working? Why it happens and how to fix it
-seoTitle: "Teleparty Not Working? 9 Fixes to Try in Order (2026)"
-description: "Teleparty not working? 9 fixes in the order worth trying: reinstall, the right video page, the TP button, browser, plan, region, ad blockers and VPNs."
-dek: Most Teleparty problems come down to a handful of causes, and Teleparty's own support page lists the first fixes to try. Here they are in order, plus the limits that look like bugs but aren't.
-excerpt: The fixes Teleparty recommends, the usual causes like browsers and Premium-only services, and what to try if it still won't start.
+title: Teleparty not working? Pick what you see and get the fix
+seoTitle: "Teleparty Not Working? Link, Sync, Netflix and Phone Fixes"
+description: "Teleparty not working? Pick the problem, your device and the streaming service, and get the steps that apply: dead links, no TP button, sync, pausing, phones."
+dek: A link that does nothing, a missing button and a party that keeps pausing have different causes. Choose yours below and skip the steps that can't help.
+excerpt: A fix finder for dead links, a missing TP button, sync trouble, pausing and phones, with a message for Teleparty support at the end.
 date: 2026-11-28
-updated: 2026-12-08
+updated: 2027-01-01
 image: teleparty-not-working.jpg
 imageAlt: A teenager on a leather sofa throwing up his hands in frustration at a laptop
 photo:
@@ -18,87 +18,131 @@ related:
   - why-watch-party-out-of-sync
   - how-to-watch-netflix-together-online
 faq:
-  - q: Why is Teleparty not working?
-    a: The most common reasons are an outdated extension, a page that isn't a video player page, a browser Teleparty doesn't support such as Firefox, a service that needs Teleparty Premium, or a title that isn't available in one person's country. Teleparty's first fix for most problems is to uninstall and reinstall the extension to get the latest version.
-  - q: Is Teleparty free?
-    a: Teleparty has a free plan for Netflix, Disney+, Hulu, Amazon, YouTube and HBO Max, according to its support page. Premium costs $6.59 a month, or $3.99 a month billed yearly ($47.88), and adds Crunchyroll, Paramount+ and ESPN+. Only Premium users can turn on their camera or microphone.
-  - q: Does Teleparty work on Firefox?
-    a: No. Teleparty's support page lists Chrome, Microsoft Edge, Safari and Opera, and says Firefox and Internet Explorer are not supported.
-  - q: Why can't I turn on my camera in Teleparty?
-    a: Camera and microphone are Premium features in Teleparty. Free users can see and hear Premium users but can't turn on their own. If you are on Premium and it still fails, check that Chrome has permission to use your camera on that site.
+  - q: Why is my Teleparty link not working?
+    a: The person who opens it needs the Teleparty extension or app first, and their own access to the same streaming service. On a computer the link only opens the show, so they still have to press play and click the red TP button to join. On an iPhone or iPad, joining also needs Teleparty Premium.
+  - q: Why does Teleparty keep pausing?
+    a: Play and pause are shared, so one person's pause can stop everyone. Ask who pressed it, then check that all of you have the same episode open and the latest extension. If it goes on, start a new party and send the new link.
   - q: Is Teleparty down right now?
-    a: Teleparty's support page doesn't link a status page. If a party fails for one person, work through the fixes above, since an old extension version or an unsupported browser is far more common than an outage. If it fails for everyone on every title even after a reinstall, write to Teleparty through its support page.
+    a: Teleparty's support page doesn't link a status page. Try a second title on another service. If a party starts there, Teleparty is up and the trouble is with the first service or title. If nothing starts for anyone after a reinstall, write to Teleparty.
+  - q: Why is Teleparty not working on Netflix?
+    a: The party needs a playing video, so the address has to start with netflix.com/watch/. Use the main account profile, and check that the title is in everyone's Netflix catalog. In the Android app, Teleparty suggests a restart, a Netflix password reset and another network.
   - q: Why is Teleparty not working on Disney Plus?
-    a: Disney+ is on Teleparty's free plan, so a Premium limit is not the cause. Check that everyone has the latest extension, that the episode is playing on a Disney+ watch page, and that the title is available in each person's country.
-  - q: How do I contact Teleparty support?
-    a: Contact Teleparty through its [support page](https://www.teleparty.com/support) when a problem continues after reinstalling.
+    a: Disney+ is on Teleparty's free plan, so a Premium limit is not the cause on a computer. Check that everyone has the latest extension, that the episode is playing, and that the title is available in each person's country.
+  - q: Does Teleparty work on a phone?
+    a: Yes, through its app. The Android app works with the free plan. On iPhone and iPad you need Teleparty Premium to host and to join. The apps support fewer services than the browser extension.
+  - q: Does Teleparty work on Firefox?
+    a: No. Teleparty lists Chrome, Microsoft Edge, Safari and Opera, and says it is not available on Firefox.
 ---
 
-You send the link, everyone clicks it, and nothing happens. Or the TP button is gone, or the party starts for you and not for your friend. Teleparty problems are frustrating mostly because they show up right when everyone is waiting.
+You send the link, everyone clicks it, and nothing happens. Or the TP button is gone, or the film stops every two minutes. Answer three questions and you get the steps for that case.
 
-The good news is that most of them have a short list of causes. Below are the fixes in the order worth trying, starting with the ones Teleparty itself recommends on its [support page](https://www.teleparty.com/support) (checked November 28, 2026).
+<div id="teleparty-fix" class="countdown teleparty-fix" hidden>
+<form>
+<label>What happens?
+<select data-t="problem">
+<option value="link">The party link does nothing</option>
+<option value="button">The TP button is missing</option>
+<option value="start">I can't start a party</option>
+<option value="sync">We see different scenes</option>
+<option value="pause">It keeps pausing</option>
+<option value="kicked">We get kicked or skipped to the next episode</option>
+<option value="camera">Camera or microphone won't turn on</option>
+</select></label>
+<label>Where, for the person with the problem?
+<select data-t="device">
+<option value="computer">Chrome, Edge, Safari or Opera</option>
+<option value="firefox">Firefox</option>
+<option value="android">Android phone or tablet</option>
+<option value="ios">iPhone or iPad</option>
+<option value="tv">TV, Chromecast or console</option>
+</select></label>
+<label>On which service?
+<select data-t="service">
+<option value="netflix">Netflix</option>
+<option value="free">Disney+, Hulu, Prime Video, YouTube or HBO Max</option>
+<option value="premium">Crunchyroll, Paramount+, ESPN+, Peacock or Apple TV</option>
+</select></label>
+</form>
+<ol data-t="steps" aria-live="polite"></ol>
+<p class="note">Still broken? This message tells Teleparty what you already tried.</p>
+<button type="button" class="quiet" data-t="copy">Copy a message for support</button>
+</div>
+<script src="teleparty-fix.js" defer></script>
+<noscript><p>The fix finder needs JavaScript. Every case is also described below.</p></noscript>
 
-> Watchbear is a different watch party extension, not affiliated with Teleparty. We can't fix Teleparty, but everything below about Teleparty comes from its own support page.
+> Watchbear is a different watch party extension, not affiliated with Teleparty. What we say about Teleparty comes from its own [support page](https://www.teleparty.com/support), read on January 1, 2027. Where a step is general browser advice, we say so.
 
-## 1. Reinstall to get the latest version
+## The Teleparty link is not working
 
-This is Teleparty's first answer for almost every problem: "please uninstall and reinstall Teleparty to make sure you have the latest version." Streaming sites change their players often, and an old copy of the extension can stop recognizing them.
+A party link is not a video link. Three things have to be true for the person who opens it:
 
-Remove Teleparty from Chrome's extensions page, add it again from the Chrome Web Store so you get the latest version, and reload the video page. Everyone in the party should do this, not just the host. An old version on one friend's computer is enough to break the party for them.
+1. **Teleparty is installed.** Without the extension or the app, the link can't put anyone in the party.
+2. **They can play the show themselves.** Teleparty streams nothing. Everyone needs access to the same service, and the title has to be available in their country.
+3. **They join by hand.** On a computer, the link opens the show. They press play, then click the red **TP** button at the top right of the browser. Many people stop before that click.
 
-## 2. Check that you are on a video page
+On an iPhone or iPad there is a fourth condition: joining needs Teleparty Premium. The same friend can join for free from a computer.
 
-A party only starts from a page where a show is actually playing. Teleparty's support page says to confirm you're logged in to a supported service, on your main profile, with a show playing, and that the address should look like a watch page, such as `netflix.com/watch/` followed by a number.
+## The TP button is missing, or a party won't start
 
-The Netflix home screen, a title's details page or the "Who's watching?" profile picker won't work. Press play on the episode first, then start the party.
+Click the puzzle piece at the top right of the browser, find Teleparty and click the pin next to it. If it isn't in the list, install it again.
 
-## 3. Find the TP button
+The button turns red only when Teleparty finds a video. The Netflix home page, a title's details and the profile picker don't count. Log in, choose the **main account profile** and press play. On Netflix, the address should then start with `netflix.com/watch/`.
 
-If the TP button is missing from your toolbar, Chrome may have tucked it away. Click the puzzle-piece extensions menu, find Teleparty, and pin it. Teleparty suggests checking that hidden menu first and reinstalling if the button is still not there.
+If the button stays grey on a playing video, reinstall: right-click the TP button, choose **Remove from Chrome** and add the extension again. That also gives you the newest version.
 
-## 4. Use a supported browser
+## Teleparty is not syncing
 
-Teleparty's browser extension runs on Chrome, Microsoft Edge, Safari and Opera. Its support page says Firefox and Internet Explorer are not supported. If one friend is on Firefox, that is the problem, and the fix is for them to use one of the other browsers for the night.
+The chat shows play and pause, but you are watching different things. Teleparty's order is:
 
-## 5. Check the service is on your plan
+1. Everyone updates to the latest version.
+2. Everyone opens the same show **and the same episode** on the same service.
+3. In a browser, the video is playing and the main profile is selected.
+4. Start a **new party** and have everyone join with the new link.
+5. Reinstall if that changes nothing.
 
-Teleparty only works on a streaming service it lists. Its free plan covers Netflix, Disney+, Hulu, Amazon Prime Video, YouTube and HBO Max. Crunchyroll, Paramount+ and ESPN+ need Teleparty Premium. If a party works on Netflix but not on Crunchyroll, this is the likely reason, and it isn't a bug. [Is Teleparty free?](is-teleparty-free.html) lists what each plan includes.
+Live sports are different. Broadcasts of the same game have different delays, so a gap can stay even when everything works. The same service and the same broadcast for everyone keeps it small.
 
-The same goes for the camera and microphone. Only Premium users can turn them on. Everyone can see and hear the Premium users in the party, but a free user's camera button won't do anything.
+## Teleparty keeps pausing, kicking people or skipping episodes
 
-## 6. Make sure everyone can open the title
+Play and pause are shared. When one person pauses, the others stop too, so ask in the chat who pressed it before you look for a fault.
 
-A watch party doesn't send the video to anyone. Each person streams it from their own account. That means two things can quietly break a party:
+If nobody did, find out whose computer it is. Let one person leave at a time and watch for a few minutes. When the pausing ends, the last one to leave has the problem, often a slow connection. That is our advice, not Teleparty's.
 
-- **Regional catalogs.** Not every service, or every title, is available in every country. Teleparty's support page tells you to check that the show is available to everyone.
-- **Shared accounts.** If two people use the same account, the plan has to allow that many screens at once. Netflix will stop one of them otherwise.
+For people who get dropped or land in the next episode, Teleparty says to turn off **autoplay for the next episode** in the streaming service's settings, check that everyone is on the same episode, and start a new party.
 
-## 7. On Android, reset the Netflix side
+## Teleparty on a phone or TV
 
-For Netflix errors in Teleparty's Android app, its support page suggests restarting the app and selecting the video again, resetting your Netflix password because household restrictions can interfere, and trying a different network or mobile data.
+| Device | Does it work? |
+| --- | --- |
+| Android | Yes, with the app. Free plan included |
+| iPhone, iPad | Only with Teleparty Premium |
+| TV, Chromecast, Roku, console | No |
+| Computer on a TV by HDMI | Yes, with the extension |
 
-## 8. Rule out ad blockers, other extensions and VPNs
+The apps support fewer services than the extension. Open the app to see which ones you have. If a Netflix video won't play in the Android app, restart the app, reset your Netflix password because household limits can block playback, and try mobile data.
 
-This one isn't from Teleparty's page, it is general Chrome advice. Extensions that change how pages load, such as ad blockers or script blockers, can get in the way of any extension that reads a video player. Open the video in a window where those are turned off and try again. If the party works, turn them back on one at a time to find the culprit.
+## Services and features that need Premium
 
-A VPN or proxy can cause similar trouble. It can show a friend a different country's catalog, or slow the connection that keeps the party in sync. Turn it off for the evening and reload the video page.
+Netflix, Disney+, Hulu, Prime Video, YouTube and HBO Max are free in the browser extension. Crunchyroll, Paramount+, ESPN+, Peacock and Apple TV need Premium, but only for the person who **starts** the party. Friends join from the browser extension for free.
 
-## 9. Contact Teleparty
+Camera and microphone are Premium too. Free users see and hear the people who have them on. [Is Teleparty free?](is-teleparty-free.html) has the prices and the full split.
 
-If nothing above helps, write to Teleparty through its [support page](https://www.teleparty.com/support). Say which browser and service you're using, what you see, and what you have already tried. It saves a round of questions.
+## Nothing helped: ad blockers and VPNs
 
-## If you just need tonight's party to work
+This is general browser advice. Ad blockers and privacy extensions change how a page loads and can hide the player from Teleparty. Turn them off for the streaming site and reload. If the party works, turn them back on one by one.
 
-Sometimes the best fix is a different tool for the evening. [Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) is a free Chrome extension that does the same core job: it keeps everyone's player on the same second while each person streams from their own account.
+A VPN can show one of you another country's catalog. Turn it off for the evening and reload the video.
 
-Where it differs:
+After that, write to Teleparty through its [support page](https://www.teleparty.com/support). Name the service, the device and what you tried. The fix finder writes that message for you.
 
-- **Video and voice chat are free for everyone,** up to 8 people on camera at once in a room of up to 50.
-- **No fixed list of sites.** It finds the main video on the page, so it works on Netflix (with dedicated handling), YouTube, Vimeo and most sites with a standard player. Other subscription services have no dedicated handling, so test one with a friend before a big night.
-- **Chrome on a computer only.** There is no phone app and no Firefox, Edge or Safari version. If someone in your group must join from a phone, Teleparty's apps are the better pick.
+## If tonight's party has to start now
 
-Teleparty also supports bigger parties, up to 1,000 people. Our [Watchbear vs Teleparty comparison](../teleparty-alternative.html) goes through every difference, including where Teleparty is the stronger choice.
+[Watchbear](https://chromewebstore.google.com/detail/watchbear-watch-party-wat/ldegfikaldilbcpgmiopdnnhpkpcnepn) is our free Chrome extension for the same job: every player stays on the same second, and each person streams from their own account.
 
-If your party starts but players keep drifting apart, that is a different problem. See [why a watch party goes out of sync](why-watch-party-out-of-sync.html).
+- **Video and voice chat are free for everyone,** up to 8 people on camera in a room of up to 50.
+- **No fixed list of sites.** It finds the main video on the page. Netflix has dedicated handling, other subscription services don't, so test yours with a friend first.
+- **Chrome on a computer only.** If someone has to join from a phone, Teleparty's app is the better pick.
+
+The [Watchbear and Teleparty comparison](../teleparty-alternative.html) lists the rest, including where Teleparty is stronger. If the party runs but drifts apart after a while, see [why a watch party goes out of sync](why-watch-party-out-of-sync.html).
 
 *Teleparty is a trademark of its owner. Watchbear is not affiliated with or endorsed by Teleparty.*

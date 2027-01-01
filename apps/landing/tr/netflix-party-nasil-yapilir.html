@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Netflix Party Nasıl Yapılır? Ücretsiz Eklentiyle 4 Adımda · Watchbear</title>
+    <title>Netflix Party Nasıl Yapılır? Telefon, Tablet ve Bilgisayar</title>
     <meta
       name="description"
-      content="Netflix Party artık Teleparty. Ücretsiz Chrome eklentisiyle Netflix'i arkadaşlarınla 4 adımda birlikte izle. Teleparty adımları ve telefondan izleme de burada."
+      content="Netflix Party artık Teleparty. Kimin neyle izlediğini seç, telefonda ve tablette ne gerektiğini gör, Chrome'da ücretsiz partiyi 4 adımda kur."
     />
     <link rel="canonical" href="https://watchbear.net/tr/netflix-party-nasil-yapilir" />
     <link rel="alternate" hreflang="en" href="https://watchbear.net/netflix-party" />
@@ -26,7 +26,7 @@
 
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Watchbear" />
-    <meta property="og:title" content="Netflix Party Nasıl Yapılır? Ücretsiz Eklentiyle 4 Adımda · Watchbear" />
+    <meta property="og:title" content="Netflix Party Nasıl Yapılır? Telefon, Tablet ve Bilgisayar" />
     <meta property="og:description" content="Netflix Party artık Teleparty. Chrome'da ücretsiz, görüntülü sohbetli bir Netflix party'yi dört adımda kurmanın yolu." />
     <meta property="og:url" content="https://watchbear.net/tr/netflix-party-nasil-yapilir" />
     <meta property="og:locale" content="tr_TR" />
@@ -45,7 +45,7 @@
     <meta property="og:image:alt" content="Watchbear, videoları birlikte ve senkron izle" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Netflix Party Nasıl Yapılır? Ücretsiz Eklentiyle 4 Adımda · Watchbear" />
+    <meta name="twitter:title" content="Netflix Party Nasıl Yapılır? Telefon, Tablet ve Bilgisayar" />
     <meta name="twitter:description" content="Netflix Party artık Teleparty. Chrome'da ücretsiz, görüntülü sohbetli bir Netflix party'yi dört adımda kurmanın yolu." />
     <meta name="twitter:image" content="https://watchbear.net/og.png" />
     <meta name="twitter:image:alt" content="Watchbear, videoları birlikte ve senkron izle" />
@@ -60,6 +60,7 @@
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="../landing.css" />
     <script src="../nav.js" defer></script>
+    <script src="../party-check.js" defer></script>
 
     <script type="application/ld+json">
       {
@@ -69,8 +70,8 @@
             "@type": "WebPage",
             "@id": "https://watchbear.net/tr/netflix-party-nasil-yapilir#webpage",
             "url": "https://watchbear.net/tr/netflix-party-nasil-yapilir",
-            "name": "Netflix Party Nasıl Yapılır? Ücretsiz Eklentiyle 4 Adımda · Watchbear",
-            "description": "Netflix Party artık Teleparty. Ücretsiz Chrome eklentisiyle Netflix'i arkadaşlarınla 4 adımda birlikte izle. Teleparty adımları ve telefondan izleme de burada.",
+            "name": "Netflix Party Nasıl Yapılır? Telefon, Tablet ve Bilgisayar",
+            "description": "Netflix Party artık Teleparty. Kimin neyle izlediğini seç, telefonda ve tablette ne gerektiğini gör, Chrome'da ücretsiz partiyi 4 adımda kur.",
             "inLanguage": "tr",
             "isPartOf": { "@id": "https://watchbear.net/#website" },
             "about": { "@id": "https://watchbear.net/#app" },
@@ -99,7 +100,7 @@
               {
                 "@type": "Question",
                 "name": "Telefondan ya da tabletten Netflix party yapılır mı?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Watchbear ile yapılmıyor: Watchbear yalnızca bilgisayardaki Chrome'da çalışıyor, telefon ve tablette çalışmıyor. Teleparty'nin destek sayfasına göre Teleparty'nin iOS ve Android uygulamaları Netflix, Disney+, Hulu ve HBO Max'i destekliyor." }
+                "acceptedAnswer": { "@type": "Answer", "text": "Watchbear ile yapılmıyor: Watchbear yalnızca bilgisayardaki Chrome'da çalışıyor, telefon ve tablette çalışmıyor. Teleparty'nin destek sayfasına göre Teleparty'nin iOS ve Android uygulamaları Netflix, Disney+, Hulu ve HBO Max'i destekliyor. Android'de ücretsiz plan yetiyor. iPhone ve iPad'de katılmak için bile Teleparty Premium gerekiyor." }
               },
               {
                 "@type": "Question",
@@ -159,6 +160,35 @@
             sardığında herkes aynı sahneye dönüyor. Adı, Netflix Party adlı eklentiden geliyor. O eklenti bugün Teleparty adını taşıyor, Netflix party
             ise bu tür izlemenin genel adı olarak kaldı.
           </p>
+        </div>
+      </section>
+
+      <section class="block" id="cihaz" aria-labelledby="cihaz-title">
+        <div class="wrap">
+          <h2 id="cihaz-title">Kimde ne var? Netflix party olur mu?</h2>
+          <p>Odadaki herkesin cihazını seç, hangi eklentinin ya da uygulamanın gerektiğini gör.</p>
+          <div id="party-check" class="party-check" hidden>
+            <fieldset>
+              <legend>Kim neyle izleyecek?</legend>
+              <label><input type="checkbox" name="chrome" checked /> Bilgisayar, Chrome</label>
+              <label><input type="checkbox" name="other" /> Bilgisayar, Edge, Safari ya da Opera</label>
+              <label><input type="checkbox" name="firefox" /> Bilgisayar, Firefox</label>
+              <label><input type="checkbox" name="android" checked /> Android telefon ya da tablet</label>
+              <label><input type="checkbox" name="ios" /> iPhone ya da iPad</label>
+              <label><input type="checkbox" name="tv" /> Televizyon</label>
+            </fieldset>
+            <fieldset>
+              <legend>Bir de bunlar</legend>
+              <label><input type="checkbox" name="accounts" checked /> Herkesin kendi Netflix hesabı var</label>
+              <label><input type="checkbox" name="camera" /> Kameralı ya da sesli konuşmak istiyoruz</label>
+            </fieldset>
+            <div aria-live="polite">
+              <p class="result" data-t="result"></p>
+              <ul data-t="steps"></ul>
+            </div>
+          </div>
+          <noscript><p>Bu seçim kutusu JavaScript ile çalışıyor. Kısaca: herkes bilgisayarda Chrome kullanıyorsa Watchbear, telefon ya da tablet varsa Teleparty.</p></noscript>
+          <p class="source">Teleparty bilgileri <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">teleparty.com/support</a> sayfasından, 2 Ocak 2027 itibarıyla.</p>
         </div>
       </section>
 
@@ -247,7 +277,7 @@
           </p>
           <p>
             Telefondan katılması şart olan biri varsa: Teleparty'nin <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">destek sayfasına</a> göre
-            Teleparty'nin iOS ve Android uygulamaları Netflix, Disney+, Hulu ve HBO Max'i destekliyor. Uygulamalarda tarayıcı eklentisindeki her özelliğin olmadığını da yine aynı
+            Teleparty'nin iOS ve Android uygulamaları Netflix, Disney+, Hulu ve HBO Max'i destekliyor. Android'de ücretsiz plan yetiyor. iPhone ve iPad'de katılmak için bile Teleparty Premium gerekiyor. Uygulamalarda tarayıcı eklentisindeki her özelliğin olmadığını da yine aynı
             sayfada belirtiyorlar.
           </p>
         </div>
@@ -295,12 +325,12 @@
                 <tr>
                   <th scope="row">Telefon</th>
                   <td>Yok, bilgisayar gerekiyor</td>
-                  <td>iOS ve Android uygulaması var</td>
+                  <td>Android uygulaması var, iPhone ve iPad'de Premium gerekiyor</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p class="source">Teleparty bilgileri <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">teleparty.com/support</a> sayfasından, 28 Kasım 2026 itibarıyla.</p>
+          <p class="source">Teleparty bilgileri <a href="https://www.teleparty.com/support" target="_blank" rel="noopener">teleparty.com/support</a> sayfasından, 2 Ocak 2027 itibarıyla.</p>
         </div>
       </section>
 
@@ -324,7 +354,7 @@
           </div>
           <div class="qa">
             <h3>Telefondan ya da tabletten Netflix party yapılır mı?</h3>
-            <p>Watchbear ile yapılmıyor: Watchbear yalnızca bilgisayardaki Chrome'da çalışıyor, telefon ve tablette çalışmıyor. Teleparty'nin destek sayfasına göre Teleparty'nin iOS ve Android uygulamaları Netflix, Disney+, Hulu ve HBO Max'i destekliyor.</p>
+            <p>Watchbear ile yapılmıyor: Watchbear yalnızca bilgisayardaki Chrome'da çalışıyor, telefon ve tablette çalışmıyor. Teleparty'nin destek sayfasına göre Teleparty'nin iOS ve Android uygulamaları Netflix, Disney+, Hulu ve HBO Max'i destekliyor. Android'de ücretsiz plan yetiyor. iPhone ve iPad'de katılmak için bile Teleparty Premium gerekiyor.</p>
           </div>
           <div class="qa">
             <h3>Netflix'te birlikte dizi izleme nasıl yapılır?</h3>

@@ -821,3 +821,36 @@ body {
 .prose .watch-time ol:empty {
   display: none;
 }
+
+/* Picture-in-picture test clip */
+.prose .pip-test video {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 16 / 9;
+  margin: 0 0 16px;
+  border-radius: var(--r-input);
+  background: #14161a;
+}
+
+.prose .pip-test video[hidden] {
+  display: none;
+}
+
+.prose .pip-test ul {
+  margin: 0;
+  padding-left: 1.3em;
+  font-size: 16px;
+}
+
+.prose pre {
+  margin: 16px 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-input);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+}

@@ -1,11 +1,11 @@
 ---
-title: How to watch Netflix together online with friends
-seoTitle: "Netflix Watch Party: How to Watch Netflix Together Online"
-description: "How to watch Netflix together online: what everyone needs, why screen sharing Netflix rarely works, and how to set up a synced Netflix watch party in minutes."
-dek: Pressing play at the same time on two Netflix accounts works for about five minutes. Here's how to keep a Netflix watch party in sync for the whole film, and what everyone needs before you start.
-excerpt: What everyone needs, why screen sharing Netflix rarely works, and how to keep a whole group on the same scene from the opening credits on.
+title: "How to watch Netflix together: pick what you all have"
+seoTitle: "How to Watch Netflix Together: FaceTime, Phone or PC"
+description: "How to watch Netflix together on FaceTime, phones, a TV or computers. Pick what your group has and get the steps, plus what to do about the black screen."
+dek: "A film on two Netflix accounts drifts apart as soon as somebody pauses. Say what you watch on and how you talk, and get the way that fits."
+excerpt: "FaceTime, phones, a TV or computers: which way to watch Netflix together works for your group, and the steps for it."
 date: 2026-10-26
-updated: 2026-11-28
+updated: 2027-01-02
 image: how-to-watch-netflix-together-online.jpg
 imageAlt: A person on a sofa holding a TV remote and a bowl of popcorn in blue screen light
 photo:
@@ -18,6 +18,12 @@ related:
   - how-to-host-a-watch-party-online
   - why-watch-party-out-of-sync
 faq:
+  - q: Can you screen share Netflix on FaceTime?
+    a: You can start the screen share, but your friend usually sees a black picture, because Netflix protects its video from being captured. Keep FaceTime for talking and let each of you play the film on your own Netflix.
+  - q: Does Netflix work with SharePlay?
+    a: Netflix's App Store page doesn't mention SharePlay (we read it on 2 January 2027), and SharePlay only works in apps that support it. Use a countdown, or a watch party extension if you are all on computers.
+  - q: How can we watch Netflix together on our phones?
+    a: Open the same title in the Netflix app, pause at the start and press play together on a countdown. Extensions such as Watchbear only run on computers. Teleparty has phone apps, and on an iPhone or iPad each person needs its paid plan.
   - q: Can you watch Netflix together online for free?
     a: The sync part is free. Watchbear costs nothing, and everyone signs in with their own Google account. Each person still needs their own Netflix subscription, because everyone streams the film from their own account.
   - q: Does everyone need their own Netflix account to watch together?
@@ -28,23 +34,68 @@ faq:
     a: A Watchbear room holds up to 50 people, and up to 8 of them can be on voice or camera at the same time.
 ---
 
-If you want to watch Netflix together online with friends in other cities, the hard part isn't picking the film. It's keeping everyone on the same scene once somebody pauses for a snack or their connection hiccups. A countdown in the group chat gets you started. It doesn't keep you together.
+To watch Netflix together from different homes, everyone plays the film on their own Netflix and something keeps you on the same second. On computers that is a watch party extension. On phones and TVs it is a countdown. Choose what you have:
 
-The fix is a Netflix watch party: every person plays the title on their own Netflix account, and a small extension keeps those players on the same second. When one person pauses, everyone pauses. When someone skips back to catch a line, the whole room goes back with them.
+<div id="netflix-together" class="countdown teleparty-fix" hidden>
+<form>
+<label>Who has Netflix?
+<select data-t="accounts">
+<option value="all">Every household has its own</option>
+<option value="one">Only one of us</option>
+</select></label>
+<label>What do you watch on?
+<select data-t="device">
+<option value="computer">All on computers</option>
+<option value="phone">All on phones or tablets</option>
+<option value="tv">On TVs</option>
+<option value="mix">A mix</option>
+</select></label>
+<label>How do you want to talk?
+<select data-t="call">
+<option value="facetime">FaceTime</option>
+<option value="other">Discord, Zoom or another call</option>
+<option value="chat">Only in writing</option>
+</select></label>
+</form>
+<div aria-live="polite">
+<p class="cost" data-t="result"></p>
+<p data-t="why"></p>
+<ol data-t="steps"></ol>
+</div>
+</div>
+<script src="netflix-together.js" defer></script>
+<noscript><p>The chooser needs JavaScript. Every way is explained below.</p></noscript>
+
+## Can you watch Netflix together on FaceTime?
+
+Yes, as long as FaceTime carries your voices and not the film. Sharing your screen usually gives your friend a black picture, sometimes with sound. Apple's [SharePlay](https://support.apple.com/guide/iphone/shareplay-watch-listen-play-iphb657eb791/ios) would be the easy way, but it only works in apps that support it, and Netflix's [App Store page](https://apps.apple.com/us/app/netflix/id363590051) doesn't mention it.
+
+1. Call your friend on FaceTime from a phone or tablet.
+2. Both of you open the same title on Netflix on another screen, such as a TV or laptop, and pause at 0:00.
+3. Open our [movie countdown](how-to-watch-movies-together-long-distance.html#movie-countdown), set a start time and send the link. Press play on zero.
+4. Wear headphones, or the film from your room echoes into the call.
+
+If you both have a computer, use a [watch party extension](#how-to-watch-netflix-together-with-watchbear) instead of the countdown. Then a pause from one of you pauses both.
+
+## Watching on phones or a TV
+
+Watch party extensions run in a computer's browser, so they can't reach the Netflix app on a phone or a TV. The countdown works there: it shows the same seconds on every device, and it can also restart you from the middle of a film after a break.
+
+Teleparty has phone apps that sync for you. On an iPhone or iPad each person needs its paid plan. Our post on [whether Teleparty is free](is-teleparty-free.html) has the prices.
 
 ## What you need for a Netflix watch party
 
-Everyone needs their own way into Netflix. Each person streams the film from their own account, so a guest without access to the title can't watch it in the room either. Other streaming services work the same way. Netflix limits sharing one account outside a household, so check your plan before you assume a friend can borrow yours. If several people in the same home join from different computers, the number of screens your plan allows at once also matters.
+Everyone needs their own way into Netflix. Each person streams the film from their own account, so a guest without access to the title can't watch it in the room either. Other streaming services work the same way. Netflix doesn't let you share one account outside your household. On the Standard and Premium plans without ads the owner can pay for an [extra member](https://help.netflix.com/en/node/123279) in the same country. If several people in one home join from different computers, the [plan](https://help.netflix.com/en/node/24926) sets how many can play at once: two on Standard, four on Premium.
 
-Everyone also needs Chrome on a laptop or desktop, since Watchbear is a browser extension for Chrome, and a Google account to sign in to the room.
+For a synced party, everyone also needs Chrome on a laptop or desktop, since Watchbear is a browser extension for Chrome, and a Google account to sign in to the room.
 
 Last, check that the title exists for everyone. Netflix catalogs differ by country, so a film your friend in another country can see may simply not be there for you. Ask the group to search for it before the night, not five minutes before start time.
 
-## Why screen sharing Netflix rarely works
+## Can you screen share Netflix?
 
-The first thing most groups try is sharing one screen on Zoom, Discord or Google Meet. With Netflix that often ends with everyone staring at a black rectangle. Netflix protects its streams with DRM, and in many browser and call app setups the shared window comes through black while the sound keeps playing.
+You can share the window on FaceTime, Zoom, Discord or Google Meet, but the others often see a black rectangle while the sound keeps playing. Netflix protects its video, so most apps can't capture the picture. Some guides offer tricks to get around that. Netflix's [terms of use](https://help.netflix.com/legal/termsofuse) don't allow it, so we don't.
 
-When it does work, you're watching the film through a video call. The picture is compressed for faces, action scenes smear, and the host's upload speed decides the quality for everybody. We go into the details in [why screen sharing a movie looks bad](screen-share-movie-discord-zoom.html).
+Even when a picture comes through, it is squeezed for a video call: action scenes smear, and one person's upload speed decides the quality for everybody. For Discord, see [how to stream Netflix on Discord](screen-share-movie-discord-zoom.html).
 
 A sync extension avoids all of that. Nobody's screen gets shared. Each player streams from Netflix at full quality, and the only thing passing between you is the state of the video playback: playing or paused, and at which second.
 

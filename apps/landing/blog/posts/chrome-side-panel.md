@@ -1,11 +1,11 @@
 ---
 title: How to use the Chrome side panel, and how to close it
-seoTitle: "Chrome Side Panel: How to Open, Move, Close or Get Rid of It"
-description: How to open, pin, resize and move the Chrome side panel, how to close it or get rid of it when it keeps opening, and how extensions use it.
-dek: The side panel is the column that opens next to the page for bookmarks, history, Google Lens and some extensions. It is easy to open by accident and not obvious how to move or close. Here is all of it in one place.
+seoTitle: "Chrome Side Panel: Close It, Move It or Stop It Opening"
+description: Something opened at the side of Chrome? Pick what you see, from bookmarks or Gemini to vertical tabs and split view, and get the steps to close it.
+dek: Close it with the X at the top right of the panel, then unpin its icon from the toolbar. If there is no X, you are probably looking at vertical tabs or split view, which close in another way.
 excerpt: Opening, pinning, resizing, moving and closing Chrome's side panel, and how extensions like Watchbear put their own panel there.
 date: 2026-11-28
-updated: 2026-12-08
+updated: 2027-01-02
 image: chrome-side-panel.jpg
 imageAlt: Hands on a laptop keyboard with a browser open on the screen, next to a cup of coffee on a wooden table
 photo:
@@ -28,13 +28,43 @@ faq:
     a: Select the Close button at the top right of the panel. If a pinned toolbar icon keeps opening it, right-click the icon and choose Unpin.
   - q: How do I get rid of the side panel in Chrome for good?
     a: Google's help page lists no setting that turns the side panel off. Close it, unpin every side panel icon from the toolbar, and turn off any extension that opens it by itself on chrome://extensions. It then only opens when you ask for it.
+  - q: How do I get rid of the tabs on the side of Chrome?
+    a: Those are vertical tabs, not the side panel. Right-click any tab and choose Show Tabs Horizontally, and the tabs go back to the top of the window.
+  - q: How do I remove Gemini from the side of Chrome?
+    a: Close the panel, then right-click Ask Gemini at the top of the browser and choose Unpin Gemini. Settings, AI innovations, Gemini in Chrome has the switches for the browser, the menu bar and the system tray.
+  - q: Why is Chrome showing two pages next to each other?
+    a: That is split view. Click Close at the bottom right of the page you don't need, or click the split view icon left of the address bar and choose Separate split view to keep both as tabs.
   - q: Can I make the side panel wider?
     a: Yes. Hold the drag handle on the edge of the panel and pull it to the width you want.
 ---
 
 Chrome's side panel is the column that opens next to the page instead of over it. You can read your bookmarks, scroll through history or use Google Lens there while the page you were on stays visible. Extensions can put their own content in it too, which is how some tools show a chat or notes beside a website.
 
-The steps below are from Google's help page, [Manage Chrome side panel](https://support.google.com/chrome/answer/13156494), checked on 28 November 2026. They apply to Chrome on a computer, Chromebooks included.
+## What opened at the side?
+
+Chrome can now put four different things beside a page, and each one closes in its own way. Pick what you see.
+
+<div id="side-panel" class="countdown teleparty-fix" hidden>
+<form>
+<label>What is at the side?
+<select data-t="what">
+<option value="builtin">Bookmarks, history or Lens</option>
+<option value="search">Google Search</option>
+<option value="gemini">Gemini chat</option>
+<option value="tabs">A list of my open tabs</option>
+<option value="split">A second web page</option>
+<option value="extension">Something from an extension</option>
+</select></label>
+</form>
+<div aria-live="polite">
+<p class="cost" data-t="name"></p>
+<ol data-t="steps"></ol>
+</div>
+</div>
+<script src="side-panel.js" defer></script>
+<noscript><p>The picker needs JavaScript. Every case is also described below.</p></noscript>
+
+The steps are from Google's help pages on the [side panel](https://support.google.com/chrome/answer/13156494), [tabs](https://support.google.com/chrome/answer/2391819), [split view](https://support.google.com/chrome/answer/16971124) and [Gemini in Chrome](https://support.google.com/chrome/answer/16283624), read on 2 January 2027. They apply to Chrome on a computer.
 
 ## What can open in the side panel
 
@@ -88,6 +118,22 @@ Google's help page lists no setting that switches the side panel off. It opens b
 2. **Extensions.** Some extensions open their panel when you click their toolbar icon. Unpin that extension from the puzzle-piece menu, or turn it off on `chrome://extensions` if you don't need it.
 
 After that the panel only opens when you choose a panel from the **More** menu.
+
+### Gemini at the side
+
+Gemini in Chrome opens in the same place. Right-click **Ask Gemini** at the top of the browser and choose **Unpin Gemini**. To hide it in every place, open **Settings**, **AI innovations**, **Gemini in Chrome** and turn off **Show Gemini at the top of the browser**. The switch for the Mac menu bar or the Windows system tray is right below. Google is still rolling Gemini out, so you may not have these settings.
+
+## Your tabs are at the side
+
+That is the vertical tab strip, which has nothing to do with the side panel. Right-click any tab and choose **Show Tabs Horizontally**. You find the same choice in **Settings**, **Appearance**, under **Tab position**.
+
+## Two pages share one window
+
+That is split view. It often starts by accident, when you drag a tab to the edge of the window.
+
+- To drop one page, click **Close** at its bottom right.
+- To keep both, click the split view icon left of the address bar and choose **Separate split view**.
+- To stop it from starting when you drag, open **Settings**, **Appearance** and turn off **Allow split view drag-and-drop on left, right, or bottom edge of window**.
 
 If what you want is a video that stays on screen while you work in another tab or app, the side panel is the wrong tool. Use [picture-in-picture in Chrome](picture-in-picture-chrome.html), which floats the video in a small window on top of everything.
 
